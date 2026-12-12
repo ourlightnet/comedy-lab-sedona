@@ -12,7 +12,7 @@
   var CTA = ['Fund the Research 🧪', 'fund.html'];
 
   var path = location.pathname.split('/').pop() || 'index.html';
-  var home = path === 'index.html' || path === '';
+  var home = path === 'index.html' || path === '' || /^vip-/.test(path);
   var here = function (href) { return href === path; };
 
   var css = '' +
