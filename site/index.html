@@ -98,6 +98,18 @@ h1{font:400 clamp(2.5rem,min(9.4vw,10vh),5.6rem)/.98 var(--display);margin:0;let
 .foot a{text-decoration:none;border-bottom:1px solid var(--faint)}
 .foot a:hover{color:var(--ink);border-color:var(--emerald)}
 
+/* Video */
+.watch{display:inline-flex;align-items:center;gap:12px;border:1px solid rgba(244,244,242,.22);background:rgba(0,0,0,.4);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--ink);font:500 .98rem var(--body);padding:7px 20px 7px 7px;border-radius:999px;cursor:pointer;transition:border-color .2s,background .2s}
+.watch:hover{border-color:var(--emerald);background:rgba(63,207,158,.08)}
+.watch:focus-visible{outline:2px solid var(--emerald);outline-offset:3px}
+.watch em{font-style:normal;color:var(--muted)}
+.watch__play{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--emerald);color:#04140B}
+.watch__play svg{width:18px;height:18px;margin-left:2px}
+.modal{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:max(20px,env(safe-area-inset-top)) 20px;background:rgba(0,0,0,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);animation:rise .35s ease both}
+.modal__frame{width:min(100%,1100px,calc((100svh - 80px) * 16 / 9));aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.modal__frame video,.modal__frame iframe{display:block;width:100%;height:100%;border:0}
+.modal__x{position:absolute;top:max(14px,env(safe-area-inset-top));right:16px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(244,244,242,.25);background:rgba(0,0,0,.5);color:var(--ink);font-size:1.6rem;line-height:1;cursor:pointer}
+
 /* Entrance */
 .in{opacity:0;transform:translateY(14px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
 .d1{animation-delay:.05s}.d2{animation-delay:.18s}.d3{animation-delay:.3s}.d4{animation-delay:.42s}.d5{animation-delay:.54s}.d6{animation-delay:.66s}
@@ -139,6 +151,9 @@ h1{font:400 clamp(2.5rem,min(9.4vw,10vh),5.6rem)/.98 var(--display);margin:0;let
 
     <p class="lede in d3">Forty-eight hours. One house in Sedona. Comedians hand-picked by people you already know, and <strong>one open seat for someone from the audience</strong>. The doors open January&nbsp;1.</p>
 
+    <!-- Couch conversation video: set VIDEO in the script below to show this button. -->
+    <button class="watch in d4" id="watch" type="button" hidden><span class="watch__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg></span><span>Meet the team <em>· the couch conversation</em></span></button>
+
     <div class="when in d4" aria-live="off">
       <span class="label">Opening in</span>
       <div class="count" id="count" role="timer" aria-label="Time until January 1, 2027">
@@ -176,6 +191,10 @@ h1{font:400 clamp(2.5rem,min(9.4vw,10vh),5.6rem)/.98 var(--display);margin:0;let
   </div>
 </div>
 
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="The couch conversation" hidden>
+  <div class="modal__frame" id="player"></div>
+  <button class="modal__x" id="close" type="button" aria-label="Close video">&times;</button>
+</div>
 <iframe name="signup-frame" title="Sign-up" hidden></iframe>
 <script>
 (function(){
@@ -193,6 +212,25 @@ h1{font:400 clamp(2.5rem,min(9.4vw,10vh),5.6rem)/.98 var(--display);margin:0;let
   tick(); setInterval(tick, 1000);
 
   /* Brevo hosted form: posts into a hidden iframe, then we show our own thank-you. */
+  /* The couch conversation. Use ONE of these:
+     a compressed MP4 in assets/video/ (with a poster image), or a YouTube video id. */
+  var VIDEO = { mp4: '', poster: '', youtube: '' };
+  var watch = document.getElementById('watch'), modal = document.getElementById('modal'), player = document.getElementById('player');
+  if (VIDEO.mp4 || VIDEO.youtube) {
+    watch.hidden = false;
+    var open = function(){
+      player.innerHTML = VIDEO.mp4
+        ? '<video controls autoplay playsinline preload="metadata"' + (VIDEO.poster ? ' poster="' + VIDEO.poster + '"' : '') + '><source src="' + VIDEO.mp4 + '" type="video/mp4"></video>'
+        : '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(VIDEO.youtube) + '?autoplay=1&rel=0&modestbranding=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="The couch conversation"></iframe>';
+      modal.hidden = false; document.getElementById('close').focus();
+    };
+    var shut = function(){ modal.hidden = true; player.innerHTML = ''; watch.focus(); };
+    watch.addEventListener('click', open);
+    document.getElementById('close').addEventListener('click', shut);
+    modal.addEventListener('click', function(e){ if (e.target === modal) shut(); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !modal.hidden) shut(); });
+  }
+
   var WHATSAPP_URL = '';
   var form = document.getElementById('signup'), done = document.getElementById('done'), wa = document.getElementById('wa');
   if (WHATSAPP_URL) { wa.href = WHATSAPP_URL; wa.hidden = false; }
