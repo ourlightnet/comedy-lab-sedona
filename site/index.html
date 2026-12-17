@@ -469,6 +469,12 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 @media (max-width:640px){.collab-logos{gap:10px;flex-wrap:nowrap}.collab-logos img{height:auto!important;max-height:56px;max-width:17vw}}
 .board.houses{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:24px}
 .slot.in .bio a,.slot.open .bio a{color:inherit}
+.onepager{margin:22px 0 4px;display:flex;gap:18px;align-items:center;padding:16px 18px;border:1.5px solid var(--rock);border-radius:18px;text-decoration:none;color:inherit;max-width:560px}
+.onepager img{width:84px;height:auto;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.18);flex:none}
+.onepager b{display:block;font:400 1.15rem/1.2 var(--display)}
+.onepager span{display:block;color:var(--muted);font-size:.95rem;margin-top:4px}
+.onepager em{font-style:normal;font-weight:700;text-decoration:underline}
+.onepager:hover{background:rgba(0,0,0,.04)}
 </style>
 <link rel="stylesheet" href="assets/css/lines.css">
 </head>
@@ -635,22 +641,23 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 <section id="experiment"><div class="wrap">
   <div class="stack"><div class="eyebrow">A Dream Machine project · Year 1</div><h2>The Experiment</h2>
   <p style="max-width:62ch;margin:0;color:var(--muted)">Year 1 is a prototype. Here's what we're doing right now.</p></div>
+  <a class="onepager" href="assets/the-wonderverse-one-pager.pdf" target="_blank" rel="noopener"><img src="assets/img/one-pager-thumb.jpg" alt="" width="425" height="550" loading="lazy"><div><b>The Wonderverse one-pager</b><span>The whole experiment on one page, ready to print or share. <em>Download the PDF</em></span></div></a>
   <div class="xp"><span class="xp-tag">Experiment 1</span><span class="xp-sub">The house weekend · March 2027</span></div>
   <ol class="exp">
     <li><b>🏡 One house</b><span>Twin Pines in Munds Park, above Sedona, March 7 to 10, 2027.</span></li>
     <li><b>🎤 Nine comedians, three crew</b><span>One roof, 48 hours, making comedy as a team.</span></li>
     <li><b>✍️ Opening lines, picked by you</b><span>You vote on the lines that start the clips, and add your own.</span></li>
     <li><b>🎬 60-second clips</b><span>Short, strange and made for Instagram, TikTok and YouTube Shorts.</span></li>
-    <li><b>🍿 The showing at Humankind</b><span>Every clip on the big screen, plus live improv. Friday, March 19, 2027, 8 to 10pm at <a href="https://humankind.center" target="_blank" rel="noopener">Humankind.center</a>.</span></li>
+    <li><b>🍿 The showing at Humankind</b><span>Every clip on the big screen, plus live improv. Saturday, March 13, 2027, 8 to 10pm at <a href="https://humankind.center" target="_blank" rel="noopener">Humankind.center</a>.</span></li>
     <li hidden><b>📊 <a href="fund.html">An open budget</a></b><span>Funded by the City of Sedona, LightNet and people like you, with every dollar accounted for.</span></li>
   </ol>
   <div class="save" id="results">
-    <div class="save__date" aria-hidden="true"><span>Mar</span><b>19</b><span>2027</span></div>
+    <div class="save__date" aria-hidden="true"><span>Mar</span><b>13</b><span>2027</span></div>
     <a class="save__logo" href="https://humankind.center" target="_blank" rel="noopener"><img src="assets/img/collab/humankind-dark.png" alt="Humankind, humankind.center" width="338" height="287" loading="lazy"></a>
     <div class="save__body"><div class="eyebrow">Save the date · Results night</div>
       <h3>See the clips. Watch it live.</h3>
-      <p>Every clip from the house weekend on the big screen, plus live improv from the comedians. Friday, March 19, 2027, 8 to 10pm at <a href="https://humankind.center" target="_blank" rel="noopener">Humankind.center</a>.</p>
-      <div class="cta-row"><!-- Tickets: put the ticket link in href and remove "hidden". --><a class="btn" href="#" hidden>Get tickets</a><span class="save__soon">Tickets soon</span><a class="btn ghost" href="assets/comedy-lab-results-night.ics" download>Add to calendar</a><a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Comedy+Lab+Results+Night&amp;dates=20270320T030000Z/20270320T050000Z&amp;details=See+every+clip+from+the+Comedy+Lab+house+weekend%2C+plus+live+improv.+comedylabsedona.com&amp;location=Humankind.center" target="_blank" rel="noopener">Google Calendar</a></div>
+      <p>Every clip from the house weekend on the big screen, plus live improv from the comedians. Saturday, March 13, 2027, 8 to 10pm at <a href="https://humankind.center" target="_blank" rel="noopener">Humankind.center</a>.</p>
+      <div class="cta-row"><!-- Tickets: put the ticket link in href and remove "hidden". --><a class="btn" href="#" hidden>Get tickets</a><span class="save__soon">Tickets soon</span><a class="btn ghost" href="assets/comedy-lab-results-night.ics" download>Add to calendar</a><a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Comedy+Lab+Results+Night&amp;dates=20270314T030000Z/20270314T050000Z&amp;details=See+every+clip+from+the+Comedy+Lab+house+weekend%2C+plus+live+improv.+comedylabsedona.com&amp;location=Humankind.center" target="_blank" rel="noopener">Google Calendar</a></div>
     </div>
   </div>
   <div class="xp x2"><span class="xp-tag">Experiment 2</span><span class="xp-sub">The contest and the bounties</span></div>
@@ -756,6 +763,7 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
       <li><a href="#house">Twin Pines photos</a></li>
       <li><a href="https://www.airbnb.com/rooms/805076411524991297" target="_blank" rel="noopener">Book on Airbnb ↗</a></li>
       <li><a href="#experiment">The Experiment</a></li>
+      <li><a href="assets/the-wonderverse-one-pager.pdf" target="_blank" rel="noopener">One-pager (PDF)</a></li>
     </ul></nav>
     <nav aria-label="Other Labs" class="foot-other"><h4>Other Labs</h4><ul>
       <li><a href="https://fashionlabsedona.com" target="_blank" rel="noopener">Fashion Lab Sedona ↗</a></li>
