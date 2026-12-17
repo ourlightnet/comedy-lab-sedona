@@ -2,15 +2,12 @@
    screens and fold into a menu button on phones. Edit LINKS to change it. */
 (function () {
   var LINKS = [
-    ['Why now', '#why'],
-    ['Opening lines', '#prompts'],
-    ['The house', '#house'],
     ['Comedians', '#comedians'],
-    ['The Experiment', '#experiment'],
+    ['The house', '#house'],
     ['How it works', '#how'],
     ['Blog', 'blog.html']
   ];
-  var CTA = ['Fund the Research 🧪', 'fund.html'];
+  var CTA = ['Get a seat', 'seat.html']; /* Funding hidden for now. Was: ['Fund the Research 🧪', 'fund.html'] */
   var IG = 'https://instagram.com/comedylabsedona';
 
   var path = location.pathname.split('/').pop() || 'index.html';
@@ -35,7 +32,7 @@
     '.sitenav__toggle{display:none;align-items:center;gap:8px;background:transparent;border:1.5px solid rgba(255,255,255,.35);color:#FFFFFF;border-radius:999px;padding:9px 14px;font:700 .9rem/1 "Figtree",system-ui,sans-serif;cursor:pointer}' +
     '.sitenav__toggle i{display:grid;gap:4px;width:16px}.sitenav__toggle i b{display:block;height:2px;background:currentColor;border-radius:2px;transition:transform .25s,opacity .2s}' +
     '.sitenav.open .sitenav__toggle i b:nth-child(1){transform:translateY(6px) rotate(45deg)}.sitenav.open .sitenav__toggle i b:nth-child(2){opacity:0}.sitenav.open .sitenav__toggle i b:nth-child(3){transform:translateY(-6px) rotate(-45deg)}' +
-    '@media (max-width:1240px){' +
+    '@media (max-width:860px){' +
       '.sitenav__toggle{display:inline-flex}' +
       '.sitenav__links{position:absolute;left:0;right:0;top:60px;flex-direction:column;align-items:stretch;gap:2px;padding:10px 16px 20px;background:#000;border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 18px 30px rgba(0,0,0,.4);display:none}' +
       '.sitenav.open .sitenav__links{display:flex}' +
