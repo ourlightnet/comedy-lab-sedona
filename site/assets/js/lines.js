@@ -102,7 +102,7 @@
         '<button class="up" aria-label="Vote up" aria-pressed="' + (m === 1) + '">' + UP + '</button>' +
         '<b aria-label="Score">' + l.score + '</b>' +
         '<button class="down" aria-label="Vote down" aria-pressed="' + (m === -1) + '">' + DOWN + '</button></div>' +
-        '<div><q>' + esc(l.text) + '</q><div class="by">' + (sort === 'top' ? '<span class="rank">#' + (i + 1) + '</span>' : '') + (who ? 'by ' + who : 'anonymous') + '</div></div></li>';
+        '<div><q>' + esc(l.text) + '</q><div class="by">' + (sort === 'top' ? '<span class="rank">#' + (i + 1) + '</span>' : '') + (who ? 'by ' + who : 'anonymous') + ' · <a class="to-feed" href="feed.html?line=' + l.id + '#place">Map &amp; timeline</a></div></div></li>';
     }).join('');
   }
 
