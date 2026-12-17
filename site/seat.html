@@ -77,6 +77,10 @@ textarea{min-height:90px;resize:vertical}
 .seats{display:flex;flex-wrap:wrap;gap:8px}
 .seats span{font:500 .78rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:7px 11px;border:1px solid var(--line)}
 .seats .on{background:var(--rock);border-color:var(--rock);color:var(--bg)}
+.includes{border:2px solid var(--rock);border-radius:16px;padding:clamp(16px,3vw,24px);display:grid;gap:12px}
+.includes ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.includes li{display:grid;gap:2px}
+.includes b{font:400 1.15rem/1.2 var(--display)}
 .howto{background:var(--bg);border:2px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:.92rem;line-height:1.5}
 main .wrap>*{min-width:0}
 .site-foot{background:#000;color:#C9CDCF;border-top:0;padding-block:56px 32px;font-size:.92rem}
@@ -110,6 +114,15 @@ main .wrap>*{min-width:0}
   <div class="intro">
     <div class="seats" aria-label="Seat status"><span class="on">4 confirmed</span><span>1 audience seat open</span><span>1 editor seat open</span></div>
   </div>
+  <div class="includes">
+    <div class="eyebrow">The audience seat includes</div>
+    <ul>
+      <li><b>Your stay in the house</b>Sunday, March 7, 2027, check-in at 4pm, to Wednesday, March 10, 11am checkout. Twin Pines, Munds Park, about 45 minutes from Sedona.</li>
+      <li><b>$400</b>For your time in the house.</li>
+      <li><b>Airport transfer</b>We pay for your ride between the airport and the house.</li>
+      <li><b>Airfare</b>Possibly covered too. Ask us.</li>
+    </ul>
+  </div>
   <div class="panel">
     <form class="mailform" id="seat" data-subject="Comedy Lab: seat application" aria-label="Apply for a seat or suggest someone">
       <fieldset>
@@ -134,8 +147,8 @@ main .wrap>*{min-width:0}
           <label for="s-role">I'm a<select id="s-role" name="Role"><option>Comedian</option><option>Editor</option><option>Hair/makeup/costumes</option><option>Something else</option></select></label>
           <label for="s-ig">Your Instagram<input id="s-ig" name="Instagram" required maxlength="60" placeholder="@yourhandle" autocapitalize="off"></label>
         </div>
-        <div class="howto"><b>To apply, send us a clip.</b> Film a funny clip of 60 seconds or less and post it on Instagram as a <b>Collab post with <a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener">@comedylabsedona</a></b>. Then paste the link below.</div>
-        <label for="s-link">Link to your clip (Instagram collab post)<input id="s-link" name="Clip link" data-url inputmode="url" required maxlength="300" placeholder="instagram.com/reel/…"></label>
+        <div class="howto"><b>To apply, send us a clip.</b> Film a funny clip of 60 seconds or less and paste the link below (Instagram, TikTok, YouTube or Google Drive). If we love it, we'll invite you to post it as a Collab with <a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener">@comedylabsedona</a>.</div>
+        <label for="s-link">Link to your clip<input id="s-link" name="Clip link" data-url inputmode="url" required maxlength="300" placeholder="Instagram, TikTok, YouTube or Google Drive link"></label>
         <label for="s-why">Why you? (optional)<textarea id="s-why" name="Why" maxlength="1000" placeholder="Your funniest credit, your weirdest skill, your favorite dead relative…"></textarea></label>
       </fieldset>
 
