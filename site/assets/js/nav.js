@@ -10,7 +10,7 @@
     ['How it works', '#how'],
     ['Blog', 'blog.html']
   ];
-  var CTA = ['Fund the Research 🧪', 'fund.html'];
+  var CTA = ['Get a seat', 'seat.html']; /* Funding hidden for now. Was: ['Fund the Research 🧪', 'fund.html'] */
   var IG = 'https://instagram.com/comedylabsedona';
 
   var path = location.pathname.split('/').pop() || 'index.html';
