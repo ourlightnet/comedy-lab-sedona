@@ -3,7 +3,7 @@
 (function () {
   var LINKS = [
     ['Comedians', '#comedians'],
-    ['The house', '#house'],
+    ['The House', '#house'],
     ['How it works', '#how'],
     ['Blog', 'blog.html']
   ];
