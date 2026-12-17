@@ -77,6 +77,7 @@ textarea{min-height:90px;resize:vertical}
 .seats{display:flex;flex-wrap:wrap;gap:8px}
 .seats span{font:500 .78rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:7px 11px;border:1px solid var(--line)}
 .seats .on{background:var(--rock);border-color:var(--rock);color:var(--bg)}
+.howto{background:var(--bg);border:2px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:.92rem;line-height:1.5}
 main .wrap>*{min-width:0}
 .site-foot{background:#000;color:#C9CDCF;border-top:0;padding-block:56px 32px;font-size:.92rem}
 .site-foot a{color:#FFFFFF;text-decoration:none}
@@ -107,7 +108,7 @@ main .wrap>*{min-width:0}
 
 <main><div class="wrap">
   <div class="intro">
-    <div class="seats" aria-label="Seat status"><span class="on">4 confirmed</span><span>5 comedian seats open</span><span>1 editor seat open</span></div>
+    <div class="seats" aria-label="Seat status"><span class="on">4 confirmed</span><span>1 audience seat open</span><span>1 editor seat open</span></div>
   </div>
   <div class="panel">
     <form class="mailform" id="seat" data-subject="Comedy Lab: seat application" aria-label="Apply for a seat or suggest someone">
@@ -131,8 +132,10 @@ main .wrap>*{min-width:0}
         </div>
         <div class="row2">
           <label for="s-role">I'm a<select id="s-role" name="Role"><option>Comedian</option><option>Editor</option><option>Hair/makeup/costumes</option><option>Something else</option></select></label>
-          <label for="s-link">Link to your work<input id="s-link" name="Link to work" data-url inputmode="url" maxlength="300" placeholder="yoursite.com or @handle"></label>
+          <label for="s-ig">Your Instagram<input id="s-ig" name="Instagram" required maxlength="60" placeholder="@yourhandle" autocapitalize="off"></label>
         </div>
+        <div class="howto"><b>To apply, send us a clip.</b> Film a funny clip of 60 seconds or less and post it on Instagram as a <b>Collab post with <a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener">@comedylabsedona</a></b>. Then paste the link below.</div>
+        <label for="s-link">Link to your clip (Instagram collab post)<input id="s-link" name="Clip link" data-url inputmode="url" required maxlength="300" placeholder="instagram.com/reel/…"></label>
         <label for="s-why">Why you? (optional)<textarea id="s-why" name="Why" maxlength="1000" placeholder="Your funniest credit, your weirdest skill, your favorite dead relative…"></textarea></label>
       </fieldset>
 
@@ -148,7 +151,7 @@ main .wrap>*{min-width:0}
         </div>
         <div class="row2">
           <label for="n-role">They're a<select id="n-role" name="Nominee role"><option>Comedian</option><option>Editor</option><option>Hair/makeup/costumes</option><option>Something else</option></select></label>
-          <label for="n-link">Link to their work<input id="n-link" name="Nominee link" data-url inputmode="url" maxlength="300" placeholder="their site, YouTube or @handle"></label>
+          <label for="n-link">Their Instagram or a clip of theirs<input id="n-link" name="Nominee link" maxlength="300" placeholder="@theirhandle or a link"></label>
         </div>
         <label for="n-why">Why should they get a seat?<textarea id="n-why" name="Why them" maxlength="1000"></textarea></label>
       </fieldset>
