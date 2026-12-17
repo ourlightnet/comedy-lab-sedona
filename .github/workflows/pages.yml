@@ -5,6 +5,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Redeploy after the daily follower count is saved (pushes from Actions don't trigger "push").
+  workflow_run:
+    workflows: ["Track Instagram followers"]
+    types: [completed]
 
 permissions:
   contents: read
