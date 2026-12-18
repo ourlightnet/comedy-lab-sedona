@@ -426,11 +426,17 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 .donate .hint{color:#A9AEB0;font-size:.85rem}
 .btc-done{color:#3FCF9E;font-weight:700}
 @media (max-width:620px){.donate{grid-template-columns:1fr;justify-items:center;text-align:center}.donate-btns{justify-content:center}}
-.wordmark{display:inline-grid;justify-items:center;line-height:1;font:400 clamp(1.4rem,3vw,2rem)/1 var(--display);letter-spacing:.04em;color:#0B0B0B}
-.wordmark small{font:700 clamp(.6rem,1.2vw,.8rem)/1 var(--body);letter-spacing:.42em;margin-top:6px;padding-left:.42em}
 
-@media (max-width:640px){.collab-logos .wordmark{font-size:.95rem}.collab-logos .wordmark small{font-size:.45rem;letter-spacing:.3em}}
-.logo-grid>.wordmark{flex-direction:column;font-size:clamp(1.1rem,2.2vw,1.6rem);color:#0B0B0B}
+.collab-logos.headline{gap:clamp(28px,6vw,80px)}
+.collab-logos .pad{padding:0 clamp(8px,2vw,24px)}
+.collab-logos.small{gap:clamp(20px,4vw,48px)}
+.collab-logos .you,.logo-grid .you{display:grid;justify-items:center;gap:4px;text-decoration:none;color:#0B0B0B;border:2px dashed #0A7D5E;border-radius:14px;padding:10px 16px}
+.collab-logos .you b,.logo-grid .you b{font:400 1.5rem/1 var(--display)}
+.collab-logos .you span,.logo-grid .you span{font:500 .72rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#0A7D5E;text-align:center}
+.logo-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.logo-grid.four{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+.logo-grid.four>*{height:100px}
+@media (max-width:640px){.collab-logos.headline{gap:16px}.collab-logos.headline img{max-height:44px}.collab-logos.small{flex-wrap:wrap;gap:14px 20px}.collab-logos .you{padding:8px 12px}.logo-grid.three{grid-template-columns:1fr 1fr}.logo-grid.four{grid-template-columns:1fr 1fr}}
 .logo-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:32px;align-items:center}
 .logo-grid>*{height:120px;display:flex;align-items:center;justify-content:center;padding:10px;background:#FFFFFF;border:1px solid var(--line);border-radius:14px}
 .logo-grid img{max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain}
@@ -569,14 +575,19 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
   </div>
 </header>
 <div class="tile-band" aria-hidden="true"></div>
-<section class="collab-banner" aria-label="Year One Collaborators"><div class="wrap">
-  <div class="eyebrow">Year One Collaborators</div>
-  <div class="collab-logos">
-    <a href="https://thedreammachine.org" target="_blank" rel="noopener"><img src="assets/img/collab/dream-machine.png" alt="The Dream Machine" width="887" height="233" style="height:54px"></a>
+<section class="collab-banner" aria-label="Partners and collaborators"><div class="wrap">
+  <div class="eyebrow">Partners</div>
+  <div class="collab-logos headline">
+    <a class="pad" href="https://thedreammachine.org" target="_blank" rel="noopener"><img src="assets/img/collab/dream-machine.png" alt="The Dream Machine" width="887" height="233" style="height:54px"></a>
     <a href="https://www.sedonaaz.gov" target="_blank" rel="noopener"><img src="assets/img/collab/city-of-sedona.png" alt="City of Sedona" width="227" height="189" style="height:96px"></a>
-    <span class="wordmark" role="img" aria-label="Yoduh Capital">YODUH<small>CAPITAL</small></span>
-    <a href="https://humankind.center" target="_blank" rel="noopener"><img src="assets/img/collab/humankind.png" alt="Humankind, humankind.center" width="214" height="215" style="height:100px"></a>
-    <a href="https://sedonaqc.org/" target="_blank" rel="noopener"><img src="assets/img/collab/sedona-quantum-consciousness.png" alt="Sedona Quantum Consciousness" width="290" height="261" style="height:100px"></a>
+    <span class="pad"><img src="assets/img/collab/yoduh-capital.png" alt="Yoduh Capital" width="403" height="96" style="height:44px"></span>
+  </div>
+  <div class="eyebrow">Collaborators</div>
+  <div class="collab-logos small">
+    <a href="https://humankind.center" target="_blank" rel="noopener"><img src="assets/img/collab/humankind.png" alt="Humankind, humankind.center" width="214" height="215" style="height:72px"></a>
+    <a href="https://sedonaqc.org/" target="_blank" rel="noopener"><img src="assets/img/collab/sedona-quantum-consciousness.png" alt="Sedona Quantum Consciousness" width="290" height="261" style="height:72px"></a>
+    <a href="https://lightnet.org" target="_blank" rel="noopener"><img src="assets/img/collab/lightnet.png" alt="LightNet" width="600" height="142" style="height:30px"></a>
+    <a class="you" href="#followers"><b>You</b><span>See the IG map →</span></a>
   </div>
 </div></section>
 
@@ -779,14 +790,18 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 
 <section id="partners"><div class="wrap">
   <div class="stack"><div class="eyebrow">In partnership with</div><h2>Partners</h2></div>
-  <div class="logo-grid">
-    <a href="https://thedreammachine.org" target="_blank" rel="noopener"><img src="assets/img/collab/dream-machine.png" alt="The Dream Machine" width="887" height="233"></a>
+  <div class="logo-grid three">
+    <a href="https://thedreammachine.org" target="_blank" rel="noopener"><img src="assets/img/collab/dream-machine.png" alt="The Dream Machine" width="887" height="233" style="max-width:78%"></a>
     <a href="https://www.sedonaaz.gov" target="_blank" rel="noopener"><img src="assets/img/collab/city-of-sedona.png" alt="City of Sedona" width="227" height="189"></a>
-    <span class="wordmark" role="img" aria-label="Yoduh Capital">YODUH<small>CAPITAL</small></span>
+    <span><img src="assets/img/collab/yoduh-capital.png" alt="Yoduh Capital" width="403" height="96" style="max-width:78%"></span>
+  </div>
+  <div class="eyebrow" style="margin-top:32px">Collaborators</div>
+  <div class="logo-grid four">
     <a href="https://humankind.center" target="_blank" rel="noopener"><img src="assets/img/collab/humankind.png" alt="Humankind, humankind.center" width="214" height="215"></a>
     <a href="https://sedonaqc.org/" target="_blank" rel="noopener"><img src="assets/img/collab/sedona-quantum-consciousness.png" alt="Sedona Quantum Consciousness" width="290" height="261"></a>
+    <a href="https://lightnet.org" target="_blank" rel="noopener"><img src="assets/img/collab/lightnet.png" alt="LightNet" width="600" height="142" style="max-width:80%"></a>
+    <a class="you" href="#followers"><b>You</b><span>Every follower counts. See the IG map →</span></a>
   </div>
-  <p class="also">And all participants and viewers</p>
   <div class="links">
     <a href="https://fashionlabsedona.com" target="_blank" rel="noopener"><b>48 Hour Fashion Lab ↗</b><span>The Comedy Lab follows the model of Fashion Lab Sedona, where designers turn thrift finds into runway looks in 48 hours. It heads into its 4th year in 2027.</span></a>
     <a href="https://thedreammachine.org" target="_blank" rel="noopener"><b>The Dream Machine ↗</b><span>The Comedy Lab is part of the Dream Machine, a platform that helps people turn dreams into community projects through collaboration and shared resources.</span></a>
@@ -849,7 +864,7 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
     <nav aria-label="Partners"><h4>Partners</h4><ul>
       <li><a href="https://thedreammachine.org" target="_blank" rel="noopener">The Dream Machine ↗</a></li>
       <li><a href="https://www.sedonaaz.gov" target="_blank" rel="noopener">City of Sedona ↗</a></li>
-      <li>Yoduh Capital</li>
+      <li><img src="assets/img/collab/yoduh-capital-dark-bg.png" alt="Yoduh Capital" width="403" height="96" style="height:22px;width:auto;display:block;margin:2px 0"></li>
       <li><a href="https://humankind.center" target="_blank" rel="noopener">Humankind ↗</a></li>
       <li><a href="https://sedonaqc.org/" target="_blank" rel="noopener">Sedona Quantum Consciousness ↗</a></li>
       <li><a href="https://lightnet.org" target="_blank" rel="noopener">LightNet ↗</a></li>
