@@ -12,10 +12,11 @@ window.FUND = {
   anyLink: '',
   // all.link: optional Stripe Payment Link for exactly this amount, used by
   // the Buy now button until checkoutUrl is set.
-  all: { id: 'all', title: 'Fund the entire experiment', amount: 16912.59, link: '' },
+  all: { id: 'all', title: 'Fund the entire experiment', amount: 2912.59, link: '' },
   // expected: income not in hand yet, taken off the Fund it all amount.
   expected: [{ name: 'Estimated ticket sales', amount: 300 }],
   donors: [
+    { name: 'Yoduh Capital', amount: 14000, note: 'Headline sponsor. Paid $14,000 toward the experiment.' },
     { name: 'City of Sedona', amount: 4600, note: 'Grant. Covers the house, crew beds, food and event insurance, the third crew room, and $48.53 toward costumes.' }
   ],
   inkind: [
