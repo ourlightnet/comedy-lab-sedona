@@ -91,6 +91,9 @@ section{padding-block:clamp(48px,8vw,88px);border-top:1px solid var(--line)}
 .dates .d-what{grid-row:2/4!important}
 .dates li.d-hot .d-top{color:#0B0B0B}
 .dates li.d-hot .d-mo{color:#0B0B0B!important}
+.dates .d-icons [aria-label="Instagram"]{background:linear-gradient(45deg,#F58529,#DD2A7B 50%,#8134AF);border:0!important}
+.dates .d-icons [aria-label="YouTube"]{background:#FF0000;border:0!important}
+.dates .d-icons [aria-label="TikTok"]{background:#000;color:#fff;border:0!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25),-1px -1px 0 #25F4EE,1px 1px 0 #FE2C55}
 .d-btn-go{justify-self:start;display:inline-block;margin-top:4px;padding:9px 16px;border-radius:999px;background:#3FCF9E;color:#0B0B0B!important;font-weight:700;font-size:.9rem;text-decoration:none!important}
 .d-cta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
 .d-soon{font:700 .7rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase}
@@ -418,6 +421,7 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 .foot-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:16px}
 .foot-dm{display:flex;align-items:center;gap:10px;text-decoration:none!important}.foot-dm span{font:500 .7rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#9AA0A3}.foot-dm img{height:30px;width:auto;display:block}
 .foot-social{display:flex;gap:10px}.foot-social a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.25);color:#fff}.foot-social a:hover{border-color:#3FCF9E;color:#3FCF9E;text-decoration:none}.foot-social svg{width:18px;height:18px}
+.foot-social a{border:0!important;color:#fff!important}.foot-social a[aria-label="Instagram"]{background:linear-gradient(45deg,#F58529,#DD2A7B 50%,#8134AF)}.foot-social a[aria-label="YouTube"]{background:#FF0000}.foot-social a:hover{filter:brightness(1.1)}
 .foot-title{display:block;font:400 1.5rem/1.1 var(--display);color:#FFFFFF;margin-bottom:10px}
 .foot-brand{grid-column:1/-1;max-width:60ch}
 .foot-house{display:grid;gap:28px;align-content:start}
@@ -530,7 +534,13 @@ h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
 .page-only{display:none}.subpage .page-only{display:block}
 .p-role{display:block;font:500 .72rem/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;margin-top:8px}
 .logo-grid figure{margin:0;display:grid;justify-items:center;align-content:center;height:auto;min-height:150px}
-.logo-grid figure img{max-height:84px}
+.logo-grid figure{display:grid!important;grid-template-rows:96px auto;align-items:center;justify-items:center;gap:10px;padding:22px 16px 18px!important;height:auto!important}
+.logo-grid figure>a,.logo-grid figure>span{display:flex;align-items:center;justify-content:center;width:100%;height:96px}
+.logo-grid figure img{height:84px!important;max-height:84px;max-width:min(240px,100%)!important;width:auto!important;object-fit:contain}
+.logo-grid figure{justify-items:stretch!important}
+.logo-grid figure .p-role{margin:0;align-self:end}
+.logo-grid.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:66%}
+@media(max-width:700px){.logo-grid.two{max-width:none}}
 .sponsor-cta{margin-top:28px;padding:22px 24px;border:2px dashed var(--rock);border-radius:18px;display:grid;gap:6px}
 .sponsor-cta h3{margin:0;font:400 1.4rem/1.15 var(--display)}
 .sponsor-cta p{margin:0;color:var(--muted);max-width:62ch}
@@ -634,7 +644,6 @@ h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
     <a href="https://www.sedonaaz.gov" target="_blank" rel="noopener"><img class="sq" src="assets/img/collab/city-of-sedona.png" alt="City of Sedona" width="227" height="189"></a>
     <a href="https://humankind.center" target="_blank" rel="noopener"><img class="sq" src="assets/img/collab/humankind.png" alt="Humankind, humankind.center" width="214" height="215"></a>
     <a href="https://sedonaqc.org/" target="_blank" rel="noopener"><img class="sq" src="assets/img/collab/sedona-quantum-consciousness.png" alt="Sedona Quantum Consciousness" width="290" height="261"></a>
-    <a href="https://lightnet.org" target="_blank" rel="noopener"><img src="assets/img/collab/lightnet.png" alt="LightNet" width="600" height="142"></a>
   </div>
   <a class="collab-more" href="partners.html">Partners &amp; sponsors →</a>
 </div></section>
@@ -818,17 +827,16 @@ h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
 
 <section id="partners" class="page-only"><div class="wrap">
   <div class="stack"><div class="eyebrow">The people making it possible</div><h2>Partners &amp; sponsors</h2><p style="max-width:62ch;margin:0;color:var(--muted)">The Wonderverse happens because these partners said yes. Thank you.</p></div>
-  <div class="eyebrow" style="margin-top:28px">Partners</div>
+  <div class="eyebrow" style="margin-top:28px">Headline partners</div>
   <div class="logo-grid three">
-    <figure><span><img src="assets/img/collab/yoduh-capital.png" alt="Yoduh Capital" width="403" height="96" style="max-width:70%"></span><figcaption class="p-role">Headline sponsor</figcaption></figure>
-    <figure><a href="https://thedreammachine.org" target="_blank" rel="noopener"><img src="assets/img/collab/dream-machine.png" alt="The Dream Machine" width="887" height="233" style="max-width:62%"></a><figcaption class="p-role">Home of the project</figcaption></figure>
-    <figure><a href="https://www.sedonaaz.gov" target="_blank" rel="noopener"><img src="assets/img/collab/city-of-sedona.png" alt="City of Sedona" width="227" height="189"></a><figcaption class="p-role">City partner</figcaption></figure>
+    <figure><span><img src="assets/img/collab/yoduh-capital.png" alt="Yoduh Capital" width="403" height="96" style="max-width:70%"></span></figure>
+    <figure><a href="https://thedreammachine.org" target="_blank" rel="noopener"><img src="assets/img/collab/dream-machine.png" alt="The Dream Machine" width="887" height="233" style="max-width:62%"></a></figure>
+    <figure><a href="https://www.sedonaaz.gov" target="_blank" rel="noopener"><img src="assets/img/collab/city-of-sedona.png" alt="City of Sedona" width="227" height="189"></a></figure>
   </div>
   <div class="eyebrow" style="margin-top:32px">Collaborators</div>
-  <div class="logo-grid three">
-    <figure><a href="https://humankind.center" target="_blank" rel="noopener"><img src="assets/img/collab/humankind.png" alt="Humankind, humankind.center" width="214" height="215"></a><figcaption class="p-role">Live Clip Reveal venue</figcaption></figure>
-    <figure><a href="https://sedonaqc.org/" target="_blank" rel="noopener"><img src="assets/img/collab/sedona-quantum-consciousness.png" alt="Sedona Quantum Consciousness" width="290" height="261"></a><figcaption class="p-role">Collaborator</figcaption></figure>
-    <figure><a href="https://lightnet.org" target="_blank" rel="noopener"><img src="assets/img/collab/lightnet.png" alt="LightNet" width="600" height="142" style="max-width:70%"></a><figcaption class="p-role">Collaborator</figcaption></figure>
+  <div class="logo-grid two">
+    <figure><a href="https://humankind.center" target="_blank" rel="noopener"><img src="assets/img/collab/humankind.png" alt="Humankind, humankind.center" width="214" height="215"></a></figure>
+    <figure><a href="https://sedonaqc.org/" target="_blank" rel="noopener"><img src="assets/img/collab/sedona-quantum-consciousness.png" alt="Sedona Quantum Consciousness" width="290" height="261"></a></figure>
   </div>
   <div class="sponsor-cta"><h3>Want to sponsor the Wonderverse?</h3><p>We’d love to have you in the house. Write to <a href="mailto:team@lightnet.org">team@lightnet.org</a> and we’ll send you everything.</p></div>
   <div class="links">
@@ -895,7 +903,6 @@ h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
       <li><a href="https://www.sedonaaz.gov" target="_blank" rel="noopener">City of Sedona ↗</a></li>
       <li><a href="https://humankind.center" target="_blank" rel="noopener">Humankind ↗</a></li>
       <li><a href="https://sedonaqc.org/" target="_blank" rel="noopener">Sedona Quantum Consciousness ↗</a></li>
-      <li><a href="https://lightnet.org" target="_blank" rel="noopener">LightNet ↗</a></li>
     </ul></nav>
     <nav class="foot-contact" aria-label="Contact and follow"><h4>Contact</h4><ul>
       <li><a href="mailto:team@lightnet.org">team<wbr>@lightnet.org</a></li>
