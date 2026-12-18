@@ -468,12 +468,10 @@ h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
 .why .eyebrow{color:#3FCF9E}
 .why h2{font-size:clamp(2.6rem,7vw,5rem);line-height:.95;margin-top:10px;color:#FFFFFF}
 .why h2 span{background:linear-gradient(90deg,#3FCF9E,#B98CFF);-webkit-background-clip:text;background-clip:text;color:transparent}
-.why-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;align-items:stretch}
+.why-grid{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:16px;align-items:stretch}
 .why-card{border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:26px 24px;background:rgba(255,255,255,.04);display:grid;align-content:start;gap:12px}
 .why-card h3{font:400 1.35rem/1.15 var(--display);margin:0;color:#FFFFFF}
-.why-open{grid-column:1/-1;padding:clamp(28px,4vw,48px) clamp(24px,4vw,44px)}
-.why-card.why-open h3{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.05;padding-bottom:.08em;max-width:16ch;background:linear-gradient(90deg,#FFFFFF,#3FCF9E 70%,#B98CFF);-webkit-background-clip:text;background-clip:text;color:transparent}
-.why-open p{max-width:60ch;font-size:1.15rem}
+.why-weird{margin:18px 0 0;font:400 clamp(1.8rem,4.6vw,3.4rem)/1.05 var(--display);padding-bottom:.08em;max-width:22ch;background:linear-gradient(90deg,#FFFFFF,#3FCF9E 70%,#B98CFF);-webkit-background-clip:text;background-clip:text;color:transparent}
 .why-card p{margin:0;color:#E4E2EE;font-size:1.05rem;line-height:1.5}
 .why-n{font:500 .8rem/1 var(--mono);letter-spacing:.14em;color:#3FCF9E}
 .why-big{background:linear-gradient(160deg,rgba(155,93,229,.28),rgba(63,207,158,.12));border-color:rgba(185,140,255,.5)}
@@ -609,9 +607,9 @@ h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
 
 <main>
 <section id="why" class="why" aria-labelledby="why-h"><div class="wrap">
-  <div class="why-head"><div class="eyebrow">The big question</div><h2 id="why-h">Why improv?<br><span>Why now?</span></h2></div>
+  <div class="why-head"><div class="eyebrow">The big question</div><h2 id="why-h">Why improv?<br><span>Why now?</span></h2><p class="why-weird">Reality is having a weird year.</p></div>
   <div class="why-grid">
-    <div class="why-card why-open"><span class="why-n">01</span><h3>Reality is having a weird year.</h3><p>AI is challenging what it means to be conscious. ET arrival is becoming a serious conversation. Even life and death are up for debate.</p></div>
+    <div class="why-card"><span class="why-n">01</span><p>AI is challenging what it means to be conscious. ET arrival is becoming a serious conversation. Even life and death are up for debate.</p></div>
     <div class="why-card why-big"><span class="why-n">02</span><h3>What if it’s all real? Now what?</h3>
       <ul class="why-ifs"><li>What if your dead grandmother has opinions about your dating life?</li><li>What if an extraterrestrial needs a driver’s license?</li><li>What if enlightenment comes with customer service?</li></ul></div>
     <div class="why-card why-punch"><span class="why-n">03</span><p>We’re sneaking radical ideas into the world’s social feeds, <strong>one 60-second laugh at a time.</strong></p></div>
