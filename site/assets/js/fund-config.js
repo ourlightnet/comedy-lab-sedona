@@ -17,7 +17,7 @@ window.FUND = {
   // expected: income not in hand yet, taken off the Fund it all amount.
   expected: [{ name: 'Estimated ticket sales', amount: 300 }],
   donors: [
-    { name: 'Yoduh Capital', amount: 14000, general: true, note: 'Headline partner. A general gift toward everything still to raise.' },
+    { name: 'Yoduh Capital', amount: 14000, general: true, note: 'Headline sponsor. Paid $14,000 toward the experiment.' },
     { name: 'City of Sedona', amount: 4600, note: 'Grant. Covers the house, crew beds, food and event insurance, the third crew room, and $48.53 toward costumes.' }
   ],
   inkind: [
