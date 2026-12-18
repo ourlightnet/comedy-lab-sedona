@@ -426,6 +426,11 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 .donate .hint{color:#A9AEB0;font-size:.85rem}
 .btc-done{color:#3FCF9E;font-weight:700}
 @media (max-width:620px){.donate{grid-template-columns:1fr;justify-items:center;text-align:center}.donate-btns{justify-content:center}}
+.wordmark{display:inline-grid;justify-items:center;line-height:1;font:400 clamp(1.4rem,3vw,2rem)/1 var(--display);letter-spacing:.04em;color:#0B0B0B}
+.wordmark small{font:700 clamp(.6rem,1.2vw,.8rem)/1 var(--body);letter-spacing:.42em;margin-top:6px;padding-left:.42em}
+
+@media (max-width:640px){.collab-logos .wordmark{font-size:.95rem}.collab-logos .wordmark small{font-size:.45rem;letter-spacing:.3em}}
+.logo-grid>.wordmark{flex-direction:column;font-size:clamp(1.1rem,2.2vw,1.6rem);color:#0B0B0B}
 .logo-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:32px;align-items:center}
 .logo-grid>*{height:120px;display:flex;align-items:center;justify-content:center;padding:10px;background:#FFFFFF;border:1px solid var(--line);border-radius:14px}
 .logo-grid img{max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain}
@@ -569,6 +574,7 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
   <div class="collab-logos">
     <a href="https://thedreammachine.org" target="_blank" rel="noopener"><img src="assets/img/collab/dream-machine.png" alt="The Dream Machine" width="887" height="233" style="height:54px"></a>
     <a href="https://www.sedonaaz.gov" target="_blank" rel="noopener"><img src="assets/img/collab/city-of-sedona.png" alt="City of Sedona" width="227" height="189" style="height:96px"></a>
+    <span class="wordmark" role="img" aria-label="Yoduh Capital">YODUH<small>CAPITAL</small></span>
     <a href="https://humankind.center" target="_blank" rel="noopener"><img src="assets/img/collab/humankind.png" alt="Humankind, humankind.center" width="214" height="215" style="height:100px"></a>
     <a href="https://sedonaqc.org/" target="_blank" rel="noopener"><img src="assets/img/collab/sedona-quantum-consciousness.png" alt="Sedona Quantum Consciousness" width="290" height="261" style="height:100px"></a>
   </div>
@@ -776,10 +782,11 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
   <div class="logo-grid">
     <a href="https://thedreammachine.org" target="_blank" rel="noopener"><img src="assets/img/collab/dream-machine.png" alt="The Dream Machine" width="887" height="233"></a>
     <a href="https://www.sedonaaz.gov" target="_blank" rel="noopener"><img src="assets/img/collab/city-of-sedona.png" alt="City of Sedona" width="227" height="189"></a>
+    <span class="wordmark" role="img" aria-label="Yoduh Capital">YODUH<small>CAPITAL</small></span>
     <a href="https://humankind.center" target="_blank" rel="noopener"><img src="assets/img/collab/humankind.png" alt="Humankind, humankind.center" width="214" height="215"></a>
     <a href="https://sedonaqc.org/" target="_blank" rel="noopener"><img src="assets/img/collab/sedona-quantum-consciousness.png" alt="Sedona Quantum Consciousness" width="290" height="261"></a>
   </div>
-  <p class="also">Also invited: Joda Capital · And all participants and viewers</p>
+  <p class="also">And all participants and viewers</p>
   <div class="links">
     <a href="https://fashionlabsedona.com" target="_blank" rel="noopener"><b>48 Hour Fashion Lab ↗</b><span>The Comedy Lab follows the model of Fashion Lab Sedona, where designers turn thrift finds into runway looks in 48 hours. It heads into its 4th year in 2027.</span></a>
     <a href="https://thedreammachine.org" target="_blank" rel="noopener"><b>The Dream Machine ↗</b><span>The Comedy Lab is part of the Dream Machine, a platform that helps people turn dreams into community projects through collaboration and shared resources.</span></a>
@@ -842,6 +849,7 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
     <nav aria-label="Partners"><h4>Partners</h4><ul>
       <li><a href="https://thedreammachine.org" target="_blank" rel="noopener">The Dream Machine ↗</a></li>
       <li><a href="https://www.sedonaaz.gov" target="_blank" rel="noopener">City of Sedona ↗</a></li>
+      <li>Yoduh Capital</li>
       <li><a href="https://humankind.center" target="_blank" rel="noopener">Humankind ↗</a></li>
       <li><a href="https://sedonaqc.org/" target="_blank" rel="noopener">Sedona Quantum Consciousness ↗</a></li>
       <li><a href="https://lightnet.org" target="_blank" rel="noopener">LightNet ↗</a></li>
