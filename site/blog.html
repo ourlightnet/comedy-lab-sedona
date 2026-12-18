@@ -84,6 +84,9 @@ main .wrap>*{min-width:0}
 .site-foot a{color:#FFFFFF;text-decoration:none}
 .site-foot a:hover{color:#3FCF9E;text-decoration:underline}
 .foot-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr) max-content;gap:32px 28px}
+.foot-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:16px}
+.foot-dm{display:flex;align-items:center;gap:10px;text-decoration:none!important}.foot-dm span{font:500 .7rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#9AA0A3}.foot-dm img{height:30px;width:auto;display:block}
+.foot-social{display:flex;gap:10px}.foot-social a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.25);color:#fff}.foot-social a:hover{border-color:#3FCF9E;color:#3FCF9E;text-decoration:none}.foot-social svg{width:18px;height:18px}
 .foot-title{display:block;font:400 1.5rem/1.1 var(--display);color:#FFFFFF;margin-bottom:10px}
 .foot-brand{grid-column:1/-1;max-width:60ch}
 .foot-house{display:grid;gap:28px;align-content:start}
@@ -146,7 +149,8 @@ main .wrap>*{min-width:0}
   <div class="foot-grid">
     <div class="foot-brand">
       <b class="foot-title">The Wonderverse</b>
-      <p>Comedy From Every Dimension. Comedy Lab Sedona presents The Wonderverse, a Dream Machine project. Year 1: Incubation in Sedona, Arizona.</p>
+      <p>Comedy from every dimension, made in one house in Sedona. Guests from other dimensions welcome.</p>
+      <div class="foot-row"><a class="foot-dm" href="https://thedreammachine.org" target="_blank" rel="noopener"><span>A project of</span><img src="assets/img/collab/dream-machine-dark-bg.png" alt="The Dream Machine" width="887" height="233"></a><span class="foot-social"><a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@comedylabsedona" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.5 12z"/></svg></a></span></div>
     </div>
     <nav aria-label="Explore"><h4>Explore</h4><ul>
       <li><a href="./#how">How it works</a></li>
@@ -157,7 +161,7 @@ main .wrap>*{min-width:0}
       <li><a href="./#updates">Get updates</a></li>
       <li hidden><a href="fund.html">Fund the Research</a></li>
     </ul></nav>
-    <div class="foot-house"><nav aria-label="The house"><h4>The house</h4><ul>
+    <div class="foot-house"><nav aria-label="The House"><h4>The House</h4><ul>
       <li><a href="./#house">Twin Pines photos</a></li>
       <li><a href="https://www.airbnb.com/rooms/805076411524991297" target="_blank" rel="noopener">Book on Airbnb ↗</a></li>
       <li><a href="./#experiment">The Experiment</a></li>
@@ -167,6 +171,8 @@ main .wrap>*{min-width:0}
       <li><a href="https://www.lightnet.org/labs/purpose" target="_blank" rel="noopener">Holomovement Purpose Lab ↗</a></li>
     </ul></nav></div>
     <nav aria-label="Partners"><h4>Partners</h4><ul>
+      <li><a href="partners.html">Partners &amp; sponsors →</a></li>
+      <li><img src="assets/img/collab/yoduh-capital-dark-bg.png" alt="Yoduh Capital" width="403" height="96" style="height:22px;width:auto;display:block;margin:2px 0"></li>
       <li><a href="https://thedreammachine.org" target="_blank" rel="noopener">The Dream Machine ↗</a></li>
       <li><a href="https://www.sedonaaz.gov" target="_blank" rel="noopener">City of Sedona ↗</a></li>
       <li><a href="https://humankind.center" target="_blank" rel="noopener">Humankind ↗</a></li>
@@ -174,8 +180,8 @@ main .wrap>*{min-width:0}
       <li><a href="https://lightnet.org" target="_blank" rel="noopener">LightNet ↗</a></li>
     </ul></nav>
     <nav class="foot-contact" aria-label="Contact and follow"><h4>Contact</h4><ul>
-      <li><a href="mailto:lab@comedylabsedona.com">lab<wbr>@comedylabsedona.com</a></li>
-      <li hidden><a href="mailto:donations@comedylabsedona.com">donations<wbr>@comedylabsedona.com</a></li>
+      <li><a href="mailto:team@lightnet.org">team<wbr>@lightnet.org</a></li>
+      <li hidden><a href="mailto:team@lightnet.org">team<wbr>@lightnet.org</a></li>
       <li><a href="sms:+14242809561">Text 424-280-9561</a></li>
       <li><a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener">Instagram ↗</a></li>
       <li><a href="https://www.youtube.com/@comedylabsedona" target="_blank" rel="noopener">YouTube ↗</a></li>

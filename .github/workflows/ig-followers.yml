@@ -1,0 +1,41 @@
+# Saves the Instagram follower count once a day so the site's tracker can chart it.
+# Automatic: add repo secrets IG_ACCESS_TOKEN and IG_USER_ID (Instagram Graph API).
+# By hand: Actions > "Track Instagram followers" > Run workflow, and type the count.
+name: Track Instagram followers
+
+on:
+  schedule:
+    - cron: '0 15 * * *'   # 8am Arizona time
+  workflow_dispatch:
+    inputs:
+      followers:
+        description: 'Follower count right now (leave blank to fetch it automatically)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ig-followers
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Record today's count
+        env:
+          FOLLOWERS: ${{ inputs.followers }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: node scripts/ig-followers.mjs
+      - name: Commit if changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "comedy-lab-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Instagram followers: $(date -u +%F)"
+          git push
