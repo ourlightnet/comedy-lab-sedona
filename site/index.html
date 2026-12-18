@@ -343,7 +343,14 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 .ob-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
 .ob-col h4{margin:0 0 10px;font:500 .78rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--brass)}
 .ob-col ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.ob-col li{display:grid;gap:2px;padding:6px 0;border-bottom:1px solid var(--line)}
+.ob-col li{display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+.ob-who{display:grid;gap:2px;flex:1;min-width:0}
+.ob-vote{display:flex;align-items:center;gap:2px;flex:none}
+.ob-vote button{width:30px;height:30px;display:grid;place-items:center;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:8px;cursor:pointer;padding:0}
+.ob-vote button svg{width:16px;height:16px}
+.ob-vote button:hover{color:var(--rock);border-color:var(--rock)}
+.ob-vote button[aria-pressed="true"]{background:var(--rock);border-color:var(--rock);color:var(--bg)}
+.ob-score{min-width:2.4em;text-align:center;font:500 .85rem/1 var(--mono);font-variant-numeric:tabular-nums}
 .ob-col li b{font-weight:700}
 .ob-col li span{font-size:.85rem;color:var(--muted)}
 .x2{--rock:#6A3FD0;--xbg:rgba(106,63,208,.07)}
@@ -675,7 +682,7 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
     <div class="slot wild x2"><span class="n">Audience seat</span><h3>The audience seat: you?</h3><span class="bio">One seat goes to someone from the audience: a stay in the house March 7 to 10, plus $400. Send us a 60-second clip to apply. <a href="seat.html">Apply →</a></span><span class="tag">Audience pick</span></div>
   </div>
   <div class="openbook" id="open-book">
-    <div class="stack"><div class="eyebrow">The open book · watch it evolve</div><h3 style="margin:0;font:400 1.6rem/1.1 var(--display)">Who we're reaching out to</h3><p>We're curating the rest of the house in the open. These are the people and groups we're inviting. Nobody on this list has said yes yet, so check back and watch it change. Know someone who belongs here? <a href="seat.html">Suggest them →</a></p></div>
+    <div class="stack"><div class="eyebrow">The open book · watch it evolve</div><h3 style="margin:0;font:400 1.6rem/1.1 var(--display)">The Comedy Lab Most Wanted</h3><p>We're curating the rest of the house in the open. These are the people and groups we're inviting. Vote them up or down to tell us who you most want in the house. Nobody on this list has said yes yet, so check back and watch it change. Know someone who belongs here? <a href="seat.html">Suggest them →</a></p></div>
     <div class="ob-grid">
       <div class="ob-col"><h4>Dream reaches · reaching out</h4><ul><li><b>Jim Carrey</b></li><li><b>Amy Poehler</b></li><li><b>Adam Sandler</b></li><li><b>Kevin James</b></li><li><b>Cheri Oteri</b></li><li><b>Duncan Trussell</b></li><li><b>Pete Holmes</b></li><li><b>Kyle Cease</b></li><li><b>Maria Bamford</b></li></ul></div>
       <div class="ob-col"><h4>Improv comedians · reaching out</h4><ul><li><b>Jef Rawls</b><span>Phoenix · JesterZ</span></li><li><b>Justin Lukasewicz</b><span>Tucson · Tucson Improv Movement</span></li><li><b>Michael Areinoff</b><span>Tucson · Tucson Improv Movement</span></li><li><b>Ashley Ward</b><span>Los Angeles · Baby Wants Candy</span></li><li><b>Jessica McKenna</b><span>Los Angeles · Off Book</span></li><li><b>Zach Reino</b><span>Los Angeles · Off Book</span></li><li><b>Brent Pella</b><span>Los Angeles</span></li></ul></div>
@@ -885,6 +892,7 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 <script src="assets/js/fun.js"></script>
 <script src="assets/js/lines-config.js"></script>
 <script src="assets/js/lines.js"></script>
+<script src="assets/js/wanted.js"></script>
 <script src="assets/js/ig-tracker.js" defer></script>
 </body>
 </html>
