@@ -79,6 +79,18 @@ section{padding-block:clamp(48px,8vw,88px);border-top:1px solid var(--line)}
 .dates li:first-child{border-left:0}
 .dates li.d-hot{background:#3FCF9E;color:#0B0B0B}
 .dates li.d-hot .d-mo,.dates li.d-hot .d-what,.dates li.d-hot .d-what b,.dates li.d-hot a{color:#0B0B0B!important}
+.dates li{grid-template-rows:auto auto auto}
+.dates .d-top{grid-column:1/-1;grid-row:1;align-self:start;display:flex;align-items:center;gap:8px;margin-bottom:14px;font:500 .74rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#FFFFFF;text-decoration:none}
+.dates .d-top svg{width:22px;height:22px;flex:none}
+.dates a.d-top:hover span{text-decoration:underline}
+.dates .d-icons a,.dates .d-icons>span[aria-label]{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.3);color:#fff}
+.dates .d-icons svg{width:17px;height:17px}
+.dates .d-icons>span:last-child{margin-left:4px}
+.dates .d-mo{grid-row:2!important;font:700 1.05rem/1 var(--mono)!important;letter-spacing:.12em!important;color:#3FCF9E!important}
+.dates .d-day{grid-row:3!important}
+.dates .d-what{grid-row:2/4!important}
+.dates li.d-hot .d-top{color:#0B0B0B}
+.dates li.d-hot .d-mo{color:#0B0B0B!important}
 .d-btn-go{justify-self:start;display:inline-block;margin-top:4px;padding:9px 16px;border-radius:999px;background:#3FCF9E;color:#0B0B0B!important;font-weight:700;font-size:.9rem;text-decoration:none!important}
 .d-cta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
 .d-soon{font:700 .7rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase}
@@ -770,16 +782,16 @@ h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
 </div></section>
 
 <section id="how" class="dark-black"><div class="wrap">
-  <div class="stack"><div class="eyebrow">How it works</div><h2>One house. 48 hours. Comedy from every dimension.</h2></div>
+  <div class="stack"><div class="eyebrow">How it works</div><h2>One house. 48 hours.<br>Comedy from every dimension.</h2></div>
   <div class="how">
     <div><b>1 · One house</b><h3>12 people, one roof, 48 hours</h3><p>Comedians and editors move into Twin Pines in Munds Park, above Sedona, <strong>March 7 to 10, 2027</strong>, and make comedy as a team. Many rounds open with an <a href="#prompts">opening line from you</a>. The team turns it into a clip of 60 seconds or less for Instagram, TikTok and YouTube Shorts.</p></div>
     <div><b>2 · The reveal</b><h3>Live Clip Reveal at Humankind</h3><p>Every clip from the house premieres on the big screen at Humankind.center, plus live improv from the comedians. <strong>Saturday, March 13, 2027, 8 to 10pm</strong>.</p><a class="d-btn-go" href="#results">Save the date →</a></div>
     <div><b>3 · The crowd joins in</b><h3>Your turn: make a clip, win $1,200</h3><p>The Crowd Round opens at the premiere, <strong>March 13, 2027</strong>. Grab one of our opening lines, film your own 60-second clip and go for the <strong>$1,200 prize</strong>. Funny friends welcome, first-timers too. Clips are in by <strong>June 13, 2027</strong>.</p></div>
   </div>
   <ol class="dates" aria-label="Key dates">
-    <li><span class="d-mo">Mar</span><span class="d-day">7–10</span><span class="d-what"><b>The House</b>Comedians and editors move in · Munds Park, above Sedona</span></li>
-    <li class="d-hot" id="results"><span class="d-mo">Mar</span><span class="d-day">13</span><span class="d-what"><b>Live Clip Reveal at Humankind</b>Saturday, 8 to 10pm · <a href="https://humankind.center" target="_blank" rel="noopener">Humankind.center</a><span class="d-cta"><!-- Tickets: set href and remove hidden --><a class="d-btn" href="#" hidden>Get tickets</a><span class="d-soon">Tickets soon</span><a class="d-btn" href="assets/comedy-lab-results-night.ics" download>Add to calendar</a><a class="d-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Comedy+Lab+Results+Night&amp;dates=20270314T030000Z/20270314T050000Z&amp;details=See+every+clip+from+the+Comedy+Lab+house+weekend%2C+plus+live+improv.+comedylabsedona.com&amp;location=Humankind.center" target="_blank" rel="noopener">Google Calendar</a></span></span></li>
-    <li><span class="d-mo">Jun</span><span class="d-day">13</span><span class="d-what"><b>Crowd Round</b>Open March 13 to June 13 · make a clip, win the $1,200 prize</span></li>
+    <li><a class="d-top" href="#house"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>See the house →</span></a><span class="d-mo">Mar</span><span class="d-day">7–10</span><span class="d-what"><b>The House</b>Comedians and editors move in · Munds Park, above Sedona</span></li>
+    <li class="d-hot" id="results"><span class="d-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg><span>Big screen + live improv</span></span><span class="d-mo">Mar</span><span class="d-day">13</span><span class="d-what"><b>Live Clip Reveal at Humankind</b>Saturday, 8 to 10pm · <a href="https://humankind.center" target="_blank" rel="noopener">Humankind.center</a><span class="d-cta"><!-- Tickets: set href and remove hidden --><a class="d-btn" href="#" hidden>Get tickets</a><span class="d-soon">Tickets soon</span><a class="d-btn" href="assets/comedy-lab-results-night.ics" download>Add to calendar</a><a class="d-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Comedy+Lab+Results+Night&amp;dates=20270314T030000Z/20270314T050000Z&amp;details=See+every+clip+from+the+Comedy+Lab+house+weekend%2C+plus+live+improv.+comedylabsedona.com&amp;location=Humankind.center" target="_blank" rel="noopener">Google Calendar</a></span></span></li>
+    <li><span class="d-top d-icons" aria-label="Post on Instagram, TikTok or YouTube"><a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><span aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2-2.8V9a6.2 6.2 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4z"/></svg></span><a href="https://www.youtube.com/@comedylabsedona" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.5 12z"/></svg></a><span>Post it anywhere</span></span><span class="d-mo">Jun</span><span class="d-day">13</span><span class="d-what"><b>Crowd Round</b>Open March 13 to June 13 · make a clip, win the $1,200 prize</span></li>
   </ol>
   <a class="onepager" href="assets/the-wonderverse-one-pager.pdf" target="_blank" rel="noopener"><img src="assets/img/one-pager-thumb.jpg" alt="" width="425" height="550" loading="lazy"><div><b>The Wonderverse one-pager</b><span>The whole experiment on one page, ready to print or share. <em>Download the PDF</em></span></div></a>
 </div></section>
