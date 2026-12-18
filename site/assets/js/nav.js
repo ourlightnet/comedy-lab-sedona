@@ -4,7 +4,7 @@
   var LINKS = [
     ['Comedians', '#comedians'],
     ['The House', '#house'],
-    ['How it works', '#how']
+    ['How it Works', '#how']
   ];
   var CTA = ['Get a seat', 'seat.html']; /* Funding hidden for now. Was: ['Fund the Research 🧪', 'fund.html'] */
   var IG = 'https://instagram.com/comedylabsedona';
