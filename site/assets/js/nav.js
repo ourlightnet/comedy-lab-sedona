@@ -6,7 +6,7 @@
     ['The House', '#house'],
     ['How it Works', '#how']
   ];
-  var CTA = ['Get a seat', 'seat.html']; /* Funding hidden for now. Was: ['Fund the Research 🧪', 'fund.html'] */
+  var CTA = null; /* Hidden Dec 18 per Zenka. Was: ['Get a seat', 'seat.html'] */ /* Funding hidden for now. Was: ['Fund the Research 🧪', 'fund.html'] */
   var IG = 'https://instagram.com/comedylabsedona';
 
   var path = location.pathname.split('/').pop() || 'index.html';
@@ -50,7 +50,7 @@
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
     var items = LINKS.map(function (l) {
       return '<li><a href="' + (home ? '' : './') + l[1] + '">' + l[0] + '</a></li>';
-    }).join('') + '<li><a class="ig" href="' + IG + '" target="_blank" rel="noopener" aria-label="Instagram @comedylabsedona"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span>@comedylabsedona</span></a></li>' + '<li><a class="cta" href="' + CTA[1] + '"' + (here(CTA[1]) ? ' aria-current="page"' : '') + '>' + CTA[0] + '</a></li>';
+    }).join('') + '<li><a class="ig" href="' + IG + '" target="_blank" rel="noopener" aria-label="Instagram @comedylabsedona"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span>@comedylabsedona</span></a></li>' + (CTA ? '<li><a class="cta" href="' + CTA[1] + '"' + (here(CTA[1]) ? ' aria-current="page"' : '') + '>' + CTA[0] + '</a></li>' : '');
     var nav = document.createElement('nav');
     nav.className = 'sitenav'; nav.setAttribute('aria-label', 'Site');
     nav.innerHTML = '<div class="sitenav__in"><a class="sitenav__brand" href="' + (home ? '#top' : './') + '">' + logo + '<span>The Wonderverse</span></a>' +
