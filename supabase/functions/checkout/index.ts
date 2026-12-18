@@ -9,7 +9,7 @@
 const SITE = "https://comedylabsedona.com";
 
 const PRICES: Record<string, { name: string; cents: number; max: number }> = {
-  all: { name: "Fund the entire Comedy Lab experiment", cents: 1691259, max: 1 },
+  all: { name: "Fund the entire Comedy Lab experiment", cents: 291259, max: 1 },
   costumes: { name: "Costumes for the costume closet", cents: 40000, max: 1 },
   tags: { name: "Opening and closing clip tags", cents: 40000, max: 1 },
   drives: { name: "The data vault: hard drives and SSD", cents: 206112, max: 1 },
