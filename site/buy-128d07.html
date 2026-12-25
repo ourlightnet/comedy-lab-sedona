@@ -5,14 +5,22 @@
 <!-- Private Buy now page: reached only by its link. Not in the menu, footer
      or any sitemap, and marked noindex. Charges the fixed $14,000 "remainder" item through
      the same Supabase checkout function as fund.html (cart: {remainder: 1}). -->
-<link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/img/wonderverse-favicon-64.png">
+<link rel="apple-touch-icon" href="assets/img/wonderverse-touch-180.png">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>Fund the remainder of the Wonderverse · Comedy Lab</title>
+<meta name="theme-color" content="#0B0B0B">
+<title>Fund the remainder of the Wonderverse</title>
+<meta name="description" content="9 comedians, 5 dimensions, one house in Sedona. The Wonderverse, a Dream Machine Experiment.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Wonderverse · Comedy Lab Sedona">
+<meta property="og:url" content="https://comedylabsedona.com/buy-128d07.html">
 <meta property="og:title" content="Fund the remainder of the Wonderverse">
-<meta property="og:description" content="A Dream Machine Experiment: nine comedians, one house in Sedona and 48 hours of comedy.">
-<meta property="og:image" content="https://comedylabsedona.com/assets/img/og-card.jpg?v=3">
+<meta property="og:description" content="9 comedians, 5 dimensions, one house in Sedona.">
+<meta property="og:image" content="https://comedylabsedona.com/assets/img/og-wonderverse-remainder.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Wonderverse logo: Fund the remainder of the Wonderverse">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Figtree:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
@@ -20,10 +28,10 @@
 :root{--display:"Dela Gothic One","Arial Black",Impact,sans-serif;--body:"Figtree","Segoe UI",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
 *{box-sizing:border-box}[hidden]{display:none!important}
 html,body{margin:0;min-height:100%}
-body{background:radial-gradient(120% 90% at 50% 0%,#0F3B33 0%,#000 70%) fixed;color:#F4F4F2;font:400 1.0625rem/1.6 var(--body);display:grid;place-items:center;min-height:100vh;padding:32px max(16px,env(safe-area-inset-left,0px))}
+body{background:#000 radial-gradient(120% 900px at 50% 0%,#0F3B33 0%,#000 70%) no-repeat;color:#F4F4F2;font:400 1.0625rem/1.6 var(--body);display:grid;place-items:center;min-height:100vh;padding:32px max(16px,env(safe-area-inset-left,0px))}
 .card{max-width:560px;width:100%;text-align:center;display:grid;gap:18px;justify-items:center}
 .eyebrow{font:500 .78rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#C9A66B}
-h1{font:400 clamp(2.2rem,8vw,3.6rem)/1.05 var(--display);margin:0;color:#3FCF9E;text-shadow:0 0 40px rgba(63,207,158,.4);text-wrap:balance}
+h1{font:400 clamp(1.7rem,6vw,2.6rem)/1.1 var(--display);margin:0;color:#3FCF9E;text-shadow:0 0 40px rgba(63,207,158,.4);text-wrap:balance}
 p{margin:0;opacity:.88;max-width:46ch}
 .amount{font:400 clamp(2.6rem,11vw,4.6rem)/1 var(--display);margin:6px 0}
 .btn{font:700 1.15rem/1 var(--body);padding:18px 34px;border-radius:999px;border:0;background:#3FCF9E;color:#0B0B0B;cursor:pointer;box-shadow:0 10px 30px rgba(63,207,158,.3)}
@@ -31,24 +39,54 @@ p{margin:0;opacity:.88;max-width:46ch}
 .note{font-size:.9rem;opacity:.7}
 .err{color:#FFB4A8;font-size:.95rem}
 a{color:#3FCF9E;text-underline-offset:3px}
-.tag{font:400 clamp(1.2rem,4.5vw,1.7rem)/1.15 var(--display);color:#F4F4F2}
-.logo{width:72px;height:72px}
+.tag{font:400 clamp(1.1rem,4vw,1.5rem)/1.2 var(--display);color:#F4F4F2;text-wrap:balance}
+.lockup{width:min(100%,460px);height:auto}
+.bank{width:100%;margin-top:18px;padding:22px clamp(16px,4vw,28px);border:1px solid #2A2F31;border-radius:18px;background:rgba(22,22,22,.85);display:grid;gap:12px;text-align:left}
+.bank h2{font:400 1.5rem/1.1 var(--display);margin:0}
+.bank dl{margin:0;display:grid;gap:12px}
+.bank dt{font:500 .72rem/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#A9AEB0}
+.bank dd{margin:2px 0 0;font-size:1.05rem;overflow-wrap:anywhere}
+.bank .num{font:500 1.15rem/1.3 var(--mono);letter-spacing:.04em;color:#3FCF9E}
 </style>
 </head>
 <body>
 <main class="card">
-  <img class="logo" src="assets/img/favicon-512.png" alt="">
-  <div class="eyebrow">The Comedy Lab · Sedona</div>
+  <img class="lockup" src="brand/files/wonderverse-stacked-for-dark-bg.png" alt="The Wonderverse: Comedy From Every Dimension. Comedy Lab Sedona" width="3000" height="1389">
   <h1>Fund the remainder of the Wonderverse</h1>
-  <div class="tag">Comedy from every dimension</div>
-  <p>A Dream Machine Experiment: nine comedians, one house in Sedona and 48 hours of comedy, premiering March 13, 2027 at Humankind.</p>
+  <div class="tag">9 comedians, 5 dimensions, one house in Sedona</div>
+  <p>A Dream Machine Experiment: 48 hours of comedy, premiering March 13, 2027 at Humankind.</p>
   <div class="amount">$14,000</div>
   <button class="btn" type="button" id="buy">Buy now 💳</button>
   <p class="err" id="err" role="status" hidden></p>
   <p class="note">Secure card checkout by Stripe. Your gift goes to LightNet, the nonprofit behind the Comedy Lab, and Stripe emails your receipt.</p>
+
+  <section class="bank" id="bank" hidden aria-labelledby="bank-h">
+    <div class="eyebrow">Or pay by bank transfer</div>
+    <h2 id="bank-h">Bank details</h2>
+    <dl id="bank-list"></dl>
+  </section>
+
   <p class="note">Questions? <a href="mailto:team@lightnet.org">team@lightnet.org</a></p>
 </main>
 <script src="assets/js/fund-config.js"></script>
+<script>
+/* Bank details are not in this file: they load from the page-data function,
+   only when the link carries its key (#k=...). */
+(function(){
+  var k=(location.hash.match(/[#&]k=([a-f0-9]+)/)||[])[1];if(!k)return;
+  fetch('https://zagijqsxpwwyglvtukrf.supabase.co/functions/v1/page-data',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:'buy-128d07',k:k})})
+    .then(function(r){return r.ok?r.json():null}).then(function(d){
+      if(!d||!d.bank)return;var b=d.bank,dl=document.getElementById('bank-list');
+      function row(label,lines,num){var dt=document.createElement('dt');dt.textContent=label;var dd=document.createElement('dd');if(num)dd.className='num';
+        [].concat(lines).forEach(function(t,i){if(i)dd.appendChild(document.createElement('br'));dd.appendChild(document.createTextNode(t))});dl.appendChild(dt);dl.appendChild(dd)}
+      row('Account name',[b.accountName].concat(b.accountAddress||[]));
+      row('Account number',b.accountNumber,true);
+      (b.routing||[]).forEach(function(r){row(/SWIFT/.test(r.label)?r.label:'Routing number · '+r.label,r.number,true)});
+      row('Bank',[b.bankName,b.bankAddress,b.bankPhone]);
+      document.getElementById('bank').hidden=false;
+    }).catch(function(){});
+})();
+</script>
 <script>
 (function(){
   var b=document.getElementById('buy'),e=document.getElementById('err');
