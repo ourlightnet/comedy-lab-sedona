@@ -8,7 +8,7 @@
 
 const SITE = "https://comedylabsedona.com";
 
-const PRICES: Record<string, { name: string; cents: number; max: number }> = {
+const PRICES: Record<string, { name: string; cents: number; max: number; desc?: string }> = {
   all: { name: "Fund the entire Comedy Lab experiment", cents: 291259, max: 1 },
   costumes: { name: "Costumes for the costume closet", cents: 40000, max: 1 },
   tags: { name: "Opening and closing clip tags", cents: 40000, max: 1 },
@@ -20,6 +20,8 @@ const PRICES: Record<string, { name: string; cents: number; max: number }> = {
   travel: { name: "Travel and airport transfer for one traveler", cents: 55000, max: 4 },
   admin: { name: "A month of Lab admin", cents: 25000, max: 12 },
   boost: { name: "Quarter of social boosting", cents: 30000, max: 4 },
+  // Hidden link-only page site/buy-128d07.html.
+  remainder: { name: "Fund the remainder of the Wonderverse", cents: 1400000, max: 1, desc: "Comedy from every dimension" },
 };
 
 // Pages allowed to call this function (with and without www).
@@ -67,6 +69,7 @@ Deno.serve(async (req) => {
     form.append(`line_items[${n}][price_data][currency]`, "usd");
     form.append(`line_items[${n}][price_data][unit_amount]`, String(p.cents));
     form.append(`line_items[${n}][price_data][product_data][name]`, p.name);
+    if (p.desc) form.append(`line_items[${n}][price_data][product_data][description]`, p.desc);
     form.append(`line_items[${n}][quantity]`, String(qty));
     n++;
   }
