@@ -78,6 +78,7 @@ textarea{min-height:90px;resize:vertical}
 .seats{display:flex;flex-wrap:wrap;gap:8px}
 .seats span{font:500 .78rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:7px 11px;border:1px solid var(--line)}
 .seats .on{background:var(--rock);border-color:var(--rock);color:var(--bg)}
+.seats .due{border-color:var(--rock);color:var(--rock)}
 .includes{border:2px solid var(--rock);border-radius:16px;padding:clamp(16px,3vw,24px);display:grid;gap:12px}
 .includes ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .includes li{display:grid;gap:2px}
@@ -112,13 +113,13 @@ main .wrap>*{min-width:0}
   </a>
   <div class="eyebrow" style="color:#FFFFFF;opacity:.8">The Comedy Lab · Seats</div>
   <h1>Get a seat in the house</h1>
-  <p>Nine comedians, one house, 48 hours of Interdimensional Comedy. Apply for a seat yourself, or tell us about someone who belongs here.</p>
+  <p>Nine comedians, one house, 48 hours of Interdimensional Comedy. Apply for a seat yourself, or tell us about someone who belongs here. Audience seat clips are due Sunday, February 14, 2027, before the portal closes.</p>
 </div></header>
 <div class="tile-band" aria-hidden="true"></div>
 
 <main><div class="wrap">
   <div class="intro">
-    <div class="seats" aria-label="Seat status"><span class="on">4 confirmed</span><span>1 audience seat open</span><span>2 editor positions open</span></div>
+    <div class="seats" aria-label="Seat status"><span class="on">4 confirmed</span><span>1 audience seat open</span><span>2 editor positions open</span><span class="due">Audience clips due Feb 14</span></div>
   </div>
   <div class="includes">
     <div class="eyebrow">Your seat comes with</div>
@@ -153,7 +154,7 @@ main .wrap>*{min-width:0}
           <label for="s-role">I'm a<select id="s-role" name="Role"><option>Comedian</option><option>Editor</option></select></label>
           <label for="s-ig">Your Instagram<input id="s-ig" name="Instagram" required maxlength="60" placeholder="@yourhandle" autocapitalize="off"></label>
         </div>
-        <div class="howto"><b>To apply, send us a clip.</b> Film a funny clip of 60 seconds or less and paste the link below (Instagram, TikTok, YouTube or Google Drive). If we love it, we'll invite you to post it as a Collab with <a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener">@comedylabsedona</a>.</div>
+        <div class="howto"><b>To apply, send us a clip by February 14.</b> Film a funny clip of 60 seconds or less and paste the link below (Instagram, TikTok, YouTube or Google Drive). If we love it, we'll invite you to post it as a Collab with <a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener">@comedylabsedona</a>.</div>
         <label for="s-link">Link to your clip<input id="s-link" name="Clip link" data-url inputmode="url" required maxlength="300" placeholder="Instagram, TikTok, YouTube or Google Drive link"></label>
         <label for="s-why">Why you? (optional)<textarea id="s-why" name="Why" maxlength="1000" placeholder="Your funniest credit, your weirdest skill, your favorite dead relative…"></textarea></label>
       </fieldset>
