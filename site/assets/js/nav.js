@@ -5,6 +5,7 @@
     ['Comedians', 'comedians.html'],
     ['The House', 'house.html'],
     ['How it Works', 'how-it-works.html'],
+    ['Opening Lines', 'lines.html'],
     ['Why', 'why.html']
   ];
   var CTA = null; /* Hidden Dec 18 per Zenka. Was: ['Get a seat', 'seat.html'] */ /* Funding hidden for now. Was: ['Fund the Research 🧪', 'fund.html'] */
