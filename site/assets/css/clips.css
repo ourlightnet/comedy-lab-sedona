@@ -29,14 +29,6 @@
 .clips-cta .btn{background:#3FCF9E;color:#0B0B0B}
 .clips-cta .btn:hover{background:#7FE0BF;color:#0B0B0B}
 .clips-cta a:not(.btn){color:#7FE0BF}
-/* Home: a strip of opening line clips inside Opening Lines (#prompts), linking to clips.html.
-   The full #clips section is page-only, so it shows on clips.html. */
-.clips-strip{display:grid;gap:16px;margin-top:30px}
-.clips-strip-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px}
-.clips-strip-head h3{margin:0;font:400 clamp(1.15rem,2.4vw,1.4rem)/1.1 var(--display);color:#FFFFFF}
-.clips-strip-head a{font-weight:700;color:#7FE0BF}
-.clips-strip .clip-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media (max-width:620px){.clips-strip .clip-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Player */
 .clip-player{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:20px;background:rgba(4,4,10,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
