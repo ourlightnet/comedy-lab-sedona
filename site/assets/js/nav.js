@@ -2,6 +2,7 @@
    screens and fold into a menu button on phones. Edit LINKS to change it. */
 (function () {
   var LINKS = [
+    ['Clips', 'clips.html'],
     ['Comedians', 'comedians.html'],
     ['The House', 'house.html'],
     ['How it Works', 'how-it-works.html'],
