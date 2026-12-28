@@ -85,6 +85,11 @@ section{padding-block:clamp(48px,8vw,88px);border-top:1px solid var(--line)}
 .dates .d-what b{font-size:1.1rem;line-height:1.2;color:#FFFFFF}
 .dates .d-what a{color:inherit;text-decoration:underline}
 .dates li.d-hot{background:#3FCF9E}
+.premiere-banner{display:block;position:relative;margin:32px 0 0;border:2px solid var(--rock);border-radius:18px;overflow:hidden;text-decoration:none;transition:transform .2s,border-color .2s}
+.premiere-banner img{display:block;width:100%;height:auto}
+.premiere-banner:hover,.premiere-banner:focus-visible{transform:translateY(-2px);border-color:#3FCF9E}
+.premiere-banner .pb-cta{position:absolute;right:16px;bottom:16px;background:#3FCF9E;color:#0A0A0A;font-weight:700;font-size:.95rem;padding:10px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+@media (max-width:600px){.premiere-banner .pb-cta{position:static;display:block;text-align:center;border-radius:0}}
 .dates li.d-hot .d-mo,.dates li.d-hot .d-day,.dates li.d-hot .d-what,.dates li.d-hot .d-what b,.dates li.d-hot a{color:#0B0B0B!important}
 .dates .d-link{font:700 .8rem/1.2 var(--mono);letter-spacing:.04em;color:#3FCF9E!important;text-decoration:none!important}.dates .d-link:hover{text-decoration:underline!important}
 .dates .d-icons{display:flex;gap:6px;margin-top:4px}
@@ -97,7 +102,7 @@ section{padding-block:clamp(48px,8vw,88px);border-top:1px solid var(--line)}
 .d-cta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
 .d-soon{font:700 .7rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase}
 .d-btn{display:inline-block;padding:7px 12px;border-radius:999px;border:1.5px solid #0B0B0B;font-weight:700;font-size:.82rem;text-decoration:none!important;color:#0B0B0B}
-.d-btn:hover{background:#0B0B0B;color:#3FCF9E!important}
+.d-btn:hover,.dates li.d-hot a.d-btn:hover,.dates li.d-hot a.d-btn:focus-visible{background:#0B0B0B;color:#3FCF9E!important}
 
 #how .dates .d-what b{color:#FFFFFF}
 .how>div{position:relative;padding-top:18px}
@@ -599,6 +604,17 @@ h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
 .igt-cities li::before{content:counter(c);font:500 .75rem/1.6 var(--mono);color:var(--muted);min-width:1.6em}
 .igt-cities li span{flex:1}
 .igt-cities b{font-variant-numeric:tabular-nums}
+.watch{background:#07060F;color:#FFFFFF;border-top:0;padding-block:clamp(36px,6vw,64px)}
+.watch .wrap{display:grid;gap:18px;justify-items:center;text-align:center}
+.watch .eyebrow{color:#3FCF9E}
+.watch-frame{position:relative;width:100%;max-width:960px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 20px 60px rgba(0,0,0,.55),0 0 0 1px rgba(63,207,158,.25)}
+.watch-frame img,.watch-frame iframe,.watch-frame video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;border:0;background:#000}
+.watch-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border:0;padding:0 0 11.25%;background:transparent;cursor:pointer}
+.watch-play span{width:clamp(64px,10vw,96px);height:clamp(64px,10vw,96px);border-radius:50%;display:grid;place-items:center;background:rgba(11,11,11,.55);border:2px solid #FFFFFF;backdrop-filter:blur(4px);transition:transform .2s,background .2s}
+.watch-play:hover span,.watch-play:focus-visible span{transform:scale(1.08);background:#0A7D5E}
+.watch-play svg{width:38%;height:38%;margin-left:6%;fill:#FFFFFF}
+.watch-frame.playing .watch-play,.watch-frame.playing img{display:none}
+.watch p{margin:0;color:#B9C7C2;font-size:.95rem}
 </style>
 </head>
 <body>
@@ -646,6 +662,15 @@ h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
 </div></section>
 
 <main>
+<section id="watch" class="watch" aria-labelledby="watch-h"><div class="wrap">
+  <div class="eyebrow" id="watch-h">Watch · 60 seconds</div>
+  <div class="watch-frame" id="watch-frame" data-yt="" data-src="assets/video/wonderverse-explainer.mp4?v=26"><!-- To play from YouTube instead: put the video ID in data-yt (e.g. data-yt="dQw4w9WgXcQ") and delete assets/video/ -->
+    <img src="assets/img/explainer-poster.jpg" alt="The Wonderverse: 9 comedians, 1 house, 48 hours" width="1280" height="720" loading="lazy">
+    <button class="watch-play" type="button" aria-label="Play the Wonderverse explainer video"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></button>
+  </div>
+  <script>(function(){var f=document.getElementById('watch-frame'),id=f.dataset.yt;f.querySelector('.watch-play').addEventListener('click',function(){var e;if(id){e=document.createElement('iframe');e.src='https://www.youtube.com/embed/'+encodeURIComponent(id)+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';e.title='The Wonderverse explainer video';e.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';e.allowFullscreen=true;}else{e=document.createElement('video');e.src=f.dataset.src;e.controls=true;e.playsInline=true;e.autoplay=true;e.setAttribute('aria-label','The Wonderverse explainer video');}f.appendChild(e);f.classList.add('playing');if(e.play)e.play();});})();</script>
+</div></section>
+
 <section id="why" class="why" aria-labelledby="why-h"><div class="wrap">
   <div class="why-head"><div class="eyebrow">The big question</div><h2 id="why-h">Why improv?<br><span>Why now?</span></h2></div>
   <div class="why-grid">
@@ -661,15 +686,15 @@ h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
     <circle cx="100" cy="100" r="96" fill="url(#mg)"/><circle cx="72" cy="70" r="16" fill="#D8CEAE" opacity=".55"/><circle cx="128" cy="118" r="22" fill="#D8CEAE" opacity=".45"/><circle cx="86" cy="140" r="9" fill="#D8CEAE" opacity=".5"/><circle cx="140" cy="66" r="7" fill="#D8CEAE" opacity=".5"/></svg>
   <svg class="stars" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice"><g fill="#FFFFFF" opacity=".45"><circle cx="80" cy="70" r="2"/><circle cx="240" cy="160" r="1.5"/><circle cx="410" cy="60" r="2.2"/><circle cx="560" cy="210" r="1.4"/><circle cx="700" cy="90" r="1.8"/><circle cx="860" cy="260" r="1.5"/><circle cx="1010" cy="140" r="2"/><circle cx="1140" cy="330" r="1.6"/><circle cx="150" cy="420" r="1.6"/><circle cx="330" cy="520" r="2"/><circle cx="620" cy="470" r="1.5"/><circle cx="930" cy="540" r="2"/><circle cx="1090" cy="470" r="1.4"/><circle cx="480" cy="340" r="1.2"/></g><g fill="#A9874E" opacity=".5"><path d="M300 300l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M980 380l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z"/><path d="M760 40l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g></svg>
 </div><div class="wrap">
-  <div class="stack"><div class="eyebrow">Irresistible prompts</div><h2>Opening Lines</h2><p>Many clips start with an absurd, irresistible opening line. Add your own. Yours could go in the hat. 🎩</p></div>
+  <div class="stack"><div class="eyebrow">Irresistible prompts</div><h2>Opening Lines</h2><p>Many clips start with an absurd, irresistible opening line. Here are the crowd favorites so far. Vote them up or down, or add your own. The best ones go in the hat. 🎩</p></div>
   <div class="lw" style="display:grid;gap:22px;margin-top:28px">
     <div class="tabs" role="tablist" aria-label="Sort lines" hidden>
       <button role="tab" aria-selected="true" data-sort="top">Top</button>
       <button role="tab" aria-selected="false" data-sort="new">New</button>
     </div>
     <p class="lw-note" id="preview" hidden>Preview mode: votes and lines are saved only in this browser until the shared database is connected.</p>
-    <ol class="list" id="list" data-limit="5" aria-live="polite" hidden></ol>
-    <p hidden><a class="btn" href="lines.html">See all lines →</a></p>
+    <ol class="list" id="list" data-limit="10" aria-live="polite"></ol>
+    <p class="lw-more"><a class="btn" href="lines.html">Vote on all the lines →</a></p>
     <form class="add" id="add" autocomplete="on">
       <label for="text">Add a line</label>
       <textarea id="text" name="text" maxlength="280" required placeholder="My dead grandmother showed up in my kitchen last night and…"></textarea>
@@ -799,6 +824,10 @@ h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
     <li class="d-hot" id="results"><div class="d-date"><span class="d-mo">Mar</span><span class="d-day">12</span></div><div class="d-what"><b>Live Clip Reveal</b><span>Friday, 8 to 10pm · <a href="https://humankind.center" target="_blank" rel="noopener">Humankind.center</a></span><span class="d-cta"><a class="d-btn" href="https://www.eventbrite.com/e/comedy-lab-sedona-the-wonderverse-live-comedy-film-premiere-tickets-2007199476667" target="_blank" rel="noopener">Get tickets</a><a class="d-btn" href="assets/comedy-lab-results-night.ics" download>Add to calendar</a><a class="d-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Comedy+Lab+Results+Night&amp;dates=20270313T030000Z/20270313T050000Z&amp;details=See+every+clip+from+the+Comedy+Lab+house+weekend%2C+plus+live+improv.+comedylabsedona.com&amp;location=Humankind.center" target="_blank" rel="noopener">Google Calendar</a></span></div></li>
     <li><div class="d-date"><span class="d-mo">Jun</span><span class="d-day">13</span></div><div class="d-what"><b>Crowd Round</b><span>Open March 12 to June 13 · make a clip, win the $1,200 prize</span><a class="d-link" href="#prompts">Grab an opening line →</a><span class="d-icons" aria-label="Post on Instagram, TikTok or YouTube"><a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><span aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2-2.8V9a6.2 6.2 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4z"/></svg></span><a href="https://www.youtube.com/@comedylabsedona" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.5 12z"/></svg></a></span></div></li>
   </ol>
+  <a class="premiere-banner" href="https://www.eventbrite.com/e/comedy-lab-sedona-the-wonderverse-live-comedy-film-premiere-tickets-2007199476667" target="_blank" rel="noopener" aria-label="Get tickets on Eventbrite: The Wonderverse live comedy film premiere, Friday March 12, 2027 at Humankind">
+    <img src="assets/premiere-banner.jpg" srcset="assets/premiere-banner-1080.jpg 1080w, assets/premiere-banner.jpg 2160w" sizes="(max-width: 1200px) 100vw, 1200px" width="2160" height="1080" loading="lazy" alt="The Wonderverse live comedy film premiere, Friday March 12 at Humankind, with David Martin, Jesselynn Desmond, Daniel Flynn, Lori Creevay, Alan Steinfeld and Zenka Caro">
+    <span class="pb-cta">Get tickets on Eventbrite →</span>
+  </a>
 </div></section>
 <!-- Paused: the phases with public play-along. Restore by swapping this back in.
 <section id="houses"><div class="wrap">

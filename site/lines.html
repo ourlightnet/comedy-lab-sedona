@@ -81,12 +81,19 @@ footer{padding-block:32px;border-top:1px solid var(--line);color:var(--muted);fo
     ← The Wonderverse
   </a>
   <div class="eyebrow" style="color:#FFFFFF;opacity:.8">The Comedy Lab · Opening lines</div>
-  <h1>Lines that start a clip</h1>
-  <p>Many clips open with an irresistible line. Vote up your favorites, vote down the duds, and add your own. The best ones go in the hat. 🎩</p>
+  <h1>Vote on the opening lines</h1>
+  <p>Many clips open with an irresistible line. Tap ▲ for the ones you want the comedians to play with, ▼ for the ones you’d skip, and add your own. The top lines go in the hat. 🎩</p>
 </div></header>
 <div class="tile-band" aria-hidden="true"></div>
 
 <main><div class="wrap">
+  <div class="tabs" role="tablist" aria-label="Sort lines">
+    <button role="tab" aria-selected="true" data-sort="top">Top</button>
+    <button role="tab" aria-selected="false" data-sort="new">New</button>
+  </div>
+  <p class="lw-note" id="preview" hidden>Preview mode: votes and lines are saved only in this browser until the shared database is connected.</p>
+  <ol class="list" id="list" aria-live="polite"></ol>
+
   <form class="add" id="add" autocomplete="on">
     <label for="text">Add a line</label>
     <textarea id="text" name="text" maxlength="280" required placeholder="My dead grandmother showed up in my kitchen last night and…"></textarea>
@@ -97,13 +104,6 @@ footer{padding-block:32px;border-top:1px solid var(--line);color:var(--muted);fo
     <div class="add-foot"><span class="count" id="count">0 / 280</span><button class="btn" type="submit">Post line</button></div>
     <p class="msg" id="msg" role="status" hidden></p>
   </form>
-
-  <div class="tabs" role="tablist" aria-label="Sort lines">
-    <button role="tab" aria-selected="true" data-sort="top">Top</button>
-    <button role="tab" aria-selected="false" data-sort="new">New</button>
-  </div>
-  <p class="lw-note" id="preview" hidden>Preview mode: votes and lines are saved only in this browser until the shared database is connected.</p>
-  <ol class="list" id="list" aria-live="polite"></ol>
 </div></main>
 
 <footer class="site-foot"><div class="wrap">
