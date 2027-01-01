@@ -478,6 +478,14 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 @media (max-width:480px){.logo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.logo-grid>*{height:100px}}
 .also{margin-top:16px;color:var(--muted);font-size:.95rem}
 .hero-copy{display:grid;gap:10px;margin-top:4px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.hero-btn{display:grid;gap:5px;min-width:250px;padding:16px 24px;border-radius:16px;text-decoration:none;color:#0B0B0B;transition:transform .15s,filter .15s}
+.hero-btn b{font:700 clamp(1.1rem,2vw,1.3rem)/1.1 var(--body)}
+.hero-btn span{font:500 .78rem/1.3 var(--mono);letter-spacing:.04em;opacity:.8}
+.hero-btn.tix{background:#3FCF9E;box-shadow:0 8px 28px rgba(63,207,158,.35)}
+.hero-btn.seat{background:#FFD23F;box-shadow:0 8px 28px rgba(255,210,63,.3)}
+.hero-btn:hover,.hero-btn:focus-visible{transform:translateY(-2px);filter:brightness(1.06)}
+@media (max-width:560px){.hero-ctas{flex-direction:column}.hero-btn{min-width:0}}
 h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
 .subpage>section:first-child{border-top:0}
 .page-head{background:linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.7)),url("assets/img/house/great-room.jpg") center/cover no-repeat,#000;color:#FFFFFF;border-top:0;padding-block:clamp(48px,8vw,84px)}
@@ -654,6 +662,10 @@ h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
     </div>
     <div class="hero-copy">
       <p class="hook">A Dream Machine Project · Sedona, Arizona · March 2027</p>
+    </div>
+    <div class="hero-ctas">
+      <a class="hero-btn tix" href="https://www.eventbrite.com/e/comedy-lab-sedona-the-wonderverse-live-comedy-film-premiere-tickets-2007199476667" target="_blank" rel="noopener"><b>Get Tickets</b><span>Live premiere · Fri, March 12 · Humankind</span></a>
+      <a class="hero-btn seat" href="seat.html"><b>Apply for the Audience Seat</b><span>Send a 60-second clip by Feb 14</span></a>
     </div>
     <a class="ig-hero" href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg>Follow @comedylabsedona</a>
   </div>
