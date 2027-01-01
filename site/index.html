@@ -8,14 +8,14 @@
 <script src="assets/js/nav.js" defer></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>The Wonderverse · Comedy Lab Sedona</title>
-<meta name="description" content="Comedy Lab Sedona presents The Wonderverse: Comedy From Every Dimension. 9 comedians. 48 hours. No scripts. One house in Sedona. What could possibly go wrong?">
-<meta property="og:title" content="The Wonderverse | Comedy Lab Sedona">
-<meta property="og:description" content="9 comedians. 48 hours. No scripts. One house in Sedona. What could possibly go wrong?">
-<meta property="og:image" content="https://comedylabsedona.com/assets/img/og-card.jpg?v=2">
+<meta name="description" content="Comedy From Every Dimension. Comedians, one house in Sedona, and 48 hours to play with a weird year of reality. A Dream Machine Project, March 2027.">
+<meta property="og:title" content="The Wonderverse: Comedy From Every Dimension, made in Sedona">
+<meta property="og:description" content="Comedy From Every Dimension. Comedians, one house in Sedona, and 48 hours to play with a weird year of reality. A Dream Machine Project, March 2027.">
+<meta property="og:image" content="https://comedylabsedona.com/assets/img/og-card.jpg?v=3">
 <meta property="og:url" content="https://comedylabsedona.com/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The Wonderverse | Comedy Lab Sedona">
-<meta name="twitter:description" content="9 comedians. 48 hours. No scripts. One house in Sedona. What could possibly go wrong?">
+<meta name="twitter:title" content="The Wonderverse: Comedy From Every Dimension, made in Sedona">
+<meta name="twitter:description" content="Comedy From Every Dimension. Comedians, one house in Sedona, and 48 hours to play with a weird year of reality. A Dream Machine Project, March 2027.">
 
 <script>document.documentElement.classList.add('js')</script>
 <script>
@@ -74,6 +74,37 @@ section{padding-block:clamp(48px,8vw,88px);border-top:1px solid var(--line)}
 .how b{font:500 .85rem/1 var(--mono);color:var(--rock)}
 .how h3{margin:0;font-size:1.2rem}
 .how p{color:var(--muted)}
+.d-btn-go{justify-self:start;display:inline-block;margin-top:4px;padding:9px 16px;border-radius:999px;background:#3FCF9E;color:#0B0B0B!important;font-weight:700;font-size:.9rem;text-decoration:none!important}
+.dates{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--rock);border-radius:18px;overflow:hidden}
+.dates li{display:flex;align-items:flex-start;gap:18px;padding:24px;border-left:1px solid color-mix(in oklab,var(--rock) 40%,transparent)}
+.dates li:first-child{border-left:0}
+.dates .d-date{display:grid;justify-items:start;gap:6px;flex:none;min-width:5.2ch}
+.dates .d-mo{font:700 .95rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#3FCF9E}
+.dates .d-day{font:400 clamp(2.4rem,4.2vw,3.2rem)/.9 var(--display);white-space:nowrap;color:#FFFFFF}
+.dates .d-what{display:grid;gap:6px;align-content:start;padding-top:2px;font-size:.92rem;color:#C9CDCF;min-width:0}
+.dates .d-what b{font-size:1.1rem;line-height:1.2;color:#FFFFFF}
+.dates .d-what a{color:inherit;text-decoration:underline}
+.dates li.d-hot{background:#3FCF9E}
+.premiere-banner{display:block;position:relative;margin:32px 0 0;border:2px solid var(--rock);border-radius:18px;overflow:hidden;text-decoration:none;transition:transform .2s,border-color .2s}
+.premiere-banner img{display:block;width:100%;height:auto}
+.premiere-banner:hover,.premiere-banner:focus-visible{transform:translateY(-2px);border-color:#3FCF9E}
+.premiere-banner .pb-cta{position:absolute;right:16px;bottom:16px;background:#3FCF9E;color:#0A0A0A;font-weight:700;font-size:.95rem;padding:10px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+@media (max-width:600px){.premiere-banner .pb-cta{position:static;display:block;text-align:center;border-radius:0}}
+.dates li.d-hot .d-mo,.dates li.d-hot .d-day,.dates li.d-hot .d-what,.dates li.d-hot .d-what b,.dates li.d-hot a{color:#0B0B0B!important}
+.dates .d-link{font:700 .8rem/1.2 var(--mono);letter-spacing:.04em;color:#3FCF9E!important;text-decoration:none!important}.dates .d-link:hover{text-decoration:underline!important}
+.dates .d-icons{display:flex;gap:6px;margin-top:4px}
+.dates .d-icons a,.dates .d-icons>span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;color:#fff}
+.dates .d-icons svg{width:14px;height:14px}
+.dates .d-icons [aria-label="Instagram"]{background:linear-gradient(45deg,#F58529,#DD2A7B 50%,#8134AF)}
+.dates .d-icons [aria-label="YouTube"]{background:#FF0000}
+.dates .d-icons [aria-label="TikTok"]{background:#000;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+@media (max-width:900px){.dates{grid-template-columns:1fr}.dates li{border-left:0;border-top:1px solid color-mix(in oklab,var(--rock) 40%,transparent)}.dates li:first-child{border-top:0}}
+.d-cta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.d-soon{font:700 .7rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.d-btn{display:inline-block;padding:7px 12px;border-radius:999px;border:1.5px solid #0B0B0B;font-weight:700;font-size:.82rem;text-decoration:none!important;color:#0B0B0B}
+.d-btn:hover,.dates li.d-hot a.d-btn:hover,.dates li.d-hot a.d-btn:focus-visible{background:#0B0B0B;color:#3FCF9E!important}
+
+#how .dates .d-what b{color:#FFFFFF}
 .how>div{position:relative;padding-top:18px}
 .how>div::before{content:"";position:absolute;left:0;top:0;height:3px;width:32px;border-radius:3px;background:var(--rock);transition:width .45s cubic-bezier(.3,1.3,.5,1)}
 .how>div:hover::before{width:100%}
@@ -145,7 +176,7 @@ section{padding-block:clamp(48px,8vw,88px);border-top:1px solid var(--line)}
 @media (max-width:699px){.eyebrow.one-line{white-space:nowrap;letter-spacing:.08em;font-size:min(.78rem,calc((100vw - 34px) / 30.8))}}
 .title-row{display:flex;align-items:center;gap:clamp(10px,2vw,20px)}
 .logo .title-row svg{width:clamp(64px,10vw,124px)}
-.hero .title-row h1{font-size:clamp(2rem,8.2vw,5rem);min-width:0}
+.hero .title-row h1{font-size:clamp(2rem,6.4vw,5rem);min-width:0}
 @media (min-width:700px){.hero .title-row h1{white-space:nowrap}}
 @media (max-width:699px){.title-row{flex-direction:column;align-items:flex-start;gap:0}.logo .title-row svg{width:84px;margin:-12px 0 -10px -6px}.hero .title-row h1{font-size:min(calc((100vw - 36px) / 10.5),3.6rem);line-height:1.05;white-space:nowrap}}
 .logo-words .tagline{font:700 clamp(1.15rem,2.4vw,1.5rem)/1.2 var(--body,"Figtree",sans-serif);color:#3FCF9E}
@@ -308,11 +339,11 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 .exp span{color:var(--muted)}
 .exp-next{margin-top:18px;font-weight:700}
 .exp a{color:inherit;text-decoration:underline}
-.save{margin-top:22px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;padding:24px;border-radius:18px;background:var(--rock);color:var(--bg)}
+.save{margin-top:22px;display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center;padding:24px;border-radius:18px;background:var(--rock);color:var(--bg)}
 .save__date{display:grid;justify-items:center;width:92px;padding:12px 0;border-radius:14px;background:var(--bg);color:var(--rock);font:700 .8rem/1.2 var(--mono);text-transform:uppercase;letter-spacing:.08em}
 .save__date b{font:400 2.6rem/1 var(--display);letter-spacing:0}
-.save__body{display:grid;gap:8px;grid-column:2;grid-row:1}
-.save__logo{grid-column:3;grid-row:1;display:block;width:150px;border-radius:14px;overflow:hidden;background:#0B0B12;align-self:start}
+.save__body{display:grid;gap:8px;grid-column:1;grid-row:1}
+.save__logo{grid-column:2;grid-row:1;display:block;width:150px;border-radius:14px;overflow:hidden;background:#0B0B12;align-self:start}
 .save__logo img{display:block;width:100%;height:auto}
 .save .eyebrow{color:inherit;opacity:.8}
 .save h3{margin:0;font:400 1.5rem/1.15 var(--display)}
@@ -321,20 +352,27 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 .save a:not(.btn){color:inherit;text-decoration:underline}
 .save .btn{background:var(--bg);color:var(--rock)}
 .save .btn.ghost{background:transparent;color:inherit;border-color:currentColor}
-@media(max-width:560px){.save{grid-template-columns:auto 1fr}.save__body{grid-column:1/-1;grid-row:2}.save__logo{grid-column:2;width:120px;justify-self:end}}
+@media(max-width:560px){.save{grid-template-columns:1fr}.save__body{grid-column:1;grid-row:2}.save__logo{grid-column:1;width:110px;justify-self:start}}
 .xp{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-top:44px;padding-top:26px;border-top:3px solid var(--rock,#0A7D5E)}
 .xp-tag{font:400 clamp(1.8rem,4.5vw,2.6rem)/1 "Dela Gothic One","Arial Black",sans-serif;color:var(--rock,#0A7D5E)}
 .xp-sub{font:500 .85rem/1.2 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--brass,#A9874E)}
 .xp-card{margin-top:14px;padding:22px 24px;border-radius:18px;background:var(--surface,#F5F5F2);border:1px solid var(--line,#E2E2DE)}
 .xp-card p{margin:0;max-width:62ch;font-size:1.1rem}
-.ig-hero{justify-self:start;align-self:start;display:inline-flex;align-items:center;gap:10px;width:max-content;margin-top:14px;font:700 1.05rem/1 var(--body);padding:14px 22px;border-radius:999px;color:#fff!important;text-decoration:none;background:linear-gradient(45deg,#F58529,#DD2A7B 50%,#8134AF);box-shadow:0 8px 24px rgba(221,42,123,.35)}
-.ig-hero svg{width:22px;height:22px}
-.ig-hero:hover{filter:brightness(1.1)}
+.ig-hero{justify-self:start;align-self:start;display:inline-flex;align-items:center;gap:9px;width:max-content;margin-top:12px;font:600 .9rem/1 var(--body);padding:6px 14px 6px 6px;border-radius:999px;color:#fff!important;text-decoration:none;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(4px)}
+.ig-hero svg{width:26px;height:26px;padding:4px;box-sizing:border-box;border-radius:50%;background:linear-gradient(45deg,#F58529,#DD2A7B 50%,#8134AF)}
+.ig-hero:hover{border-color:rgba(255,255,255,.6);background:rgba(0,0,0,.6)}
 .openbook{margin-top:48px;border:2px dashed var(--line);border-radius:16px;padding:clamp(18px,4vw,32px);display:grid;gap:22px}
 .ob-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
 .ob-col h4{margin:0 0 10px;font:500 .78rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--brass)}
 .ob-col ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.ob-col li{display:grid;gap:2px;padding:6px 0;border-bottom:1px solid var(--line)}
+.ob-col li{display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+.ob-who{display:grid;gap:2px;flex:1;min-width:0}
+.ob-vote{display:flex;align-items:center;gap:2px;flex:none}
+.ob-vote button{width:30px;height:30px;display:grid;place-items:center;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:8px;cursor:pointer;padding:0}
+.ob-vote button svg{width:16px;height:16px}
+.ob-vote button:hover{color:var(--rock);border-color:var(--rock)}
+.ob-vote button[aria-pressed="true"]{background:var(--rock);border-color:var(--rock);color:var(--bg)}
+.ob-score{min-width:2.4em;text-align:center;font:500 .85rem/1 var(--mono);font-variant-numeric:tabular-nums}
 .ob-col li b{font-weight:700}
 .ob-col li span{font-size:.85rem;color:var(--muted)}
 .x2{--rock:#6A3FD0;--xbg:rgba(106,63,208,.07)}
@@ -349,7 +387,7 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 .exp2 h3{margin:0;font:400 1.5rem/1.15 var(--display)}
 .exp2 p{margin:0;color:var(--muted);max-width:62ch}
 .exp2 a{color:var(--rock);font-weight:700}
-#prompts.moonlit{position:relative;overflow:hidden;isolation:isolate;--fg:#F2F2EE;--muted:#B8BDBF;--line:#45494C;--surface:#36393C;--bg:#26282A;background:linear-gradient(180deg,#2B2D30 0%,#222426 100%);color:var(--fg)}
+#prompts.moonlit{position:relative;overflow:hidden;isolation:isolate;--fg:#FFFFFF;--muted:#D9CFF2;--line:rgba(155,93,229,.45);--surface:rgba(155,93,229,.16);--bg:rgba(7,6,15,.55);background:radial-gradient(1100px 520px at 15% -10%,rgba(155,93,229,.55),transparent 60%),radial-gradient(900px 520px at 100% 110%,rgba(63,207,158,.40),transparent 60%),radial-gradient(700px 400px at 85% 20%,rgba(255,170,80,.18),transparent 65%),#0E0A1F;color:var(--fg)}
 #prompts.moonlit h2{color:var(--fg)}
 .dark-green{--fg:#F2F2EE;--muted:#B9C7C2;--line:#24423B;--surface:#123029;--bg:#0B201C;background:linear-gradient(180deg,#0B201C,#0E2A24);color:var(--fg);border-top:0}
 .dark-black{--fg:#F2F2EE;--muted:#B5B9BB;--line:#2A2D2F;--surface:#17191A;--bg:#0B0B0B;background:#0B0B0B;color:var(--fg);border-top:0}
@@ -379,6 +417,10 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 .site-foot a{color:#FFFFFF;text-decoration:none}
 .site-foot a:hover{color:#3FCF9E;text-decoration:underline}
 .foot-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr) max-content;gap:32px 28px}
+.foot-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:16px}
+.foot-dm{display:flex;align-items:center;gap:10px;text-decoration:none!important}.foot-dm span{font:500 .7rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#9AA0A3}.foot-dm img{height:30px;width:auto;display:block}
+.foot-social{display:flex;gap:10px}.foot-social a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.25);color:#fff}.foot-social a:hover{border-color:#3FCF9E;color:#3FCF9E;text-decoration:none}.foot-social svg{width:18px;height:18px}
+.foot-social a{border:0!important;color:#fff!important}.foot-social a[aria-label="Instagram"]{background:linear-gradient(45deg,#F58529,#DD2A7B 50%,#8134AF)}.foot-social a[aria-label="YouTube"]{background:#FF0000}.foot-social a:hover{filter:brightness(1.1)}
 .foot-title{display:block;font:400 1.5rem/1.1 var(--display);color:#FFFFFF;margin-bottom:10px}
 .foot-brand{grid-column:1/-1;max-width:60ch}
 .foot-house{display:grid;gap:28px;align-content:start}
@@ -417,6 +459,17 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 .donate .hint{color:#A9AEB0;font-size:.85rem}
 .btc-done{color:#3FCF9E;font-weight:700}
 @media (max-width:620px){.donate{grid-template-columns:1fr;justify-items:center;text-align:center}.donate-btns{justify-content:center}}
+
+.collab-logos.headline{gap:clamp(28px,6vw,80px)}
+.collab-logos .pad{padding:0 clamp(8px,2vw,24px)}
+.collab-logos.small{gap:clamp(20px,4vw,48px)}
+.collab-logos .you,.logo-grid .you{display:grid;justify-items:center;gap:4px;text-decoration:none;color:#0B0B0B;border:2px dashed #0A7D5E;border-radius:14px;padding:10px 16px}
+.collab-logos .you b,.logo-grid .you b{font:400 1.5rem/1 var(--display)}
+.collab-logos .you span,.logo-grid .you span{font:500 .72rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#0A7D5E;text-align:center}
+.logo-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.logo-grid.four{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+.logo-grid.four>*{height:100px}
+@media (max-width:640px){.collab-logos.headline{gap:16px}.collab-logos.headline img{max-height:44px}.collab-logos.small{flex-wrap:wrap;gap:14px 20px}.collab-logos .you{padding:8px 12px}.logo-grid.three{grid-template-columns:1fr 1fr}.logo-grid.four{grid-template-columns:1fr 1fr}}
 .logo-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:32px;align-items:center}
 .logo-grid>*{height:120px;display:flex;align-items:center;justify-content:center;padding:10px;background:#FFFFFF;border:1px solid var(--line);border-radius:14px}
 .logo-grid img{max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain}
@@ -424,7 +477,14 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 @media (max-width:480px){.logo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.logo-grid>*{height:100px}}
 .also{margin-top:16px;color:var(--muted);font-size:.95rem}
 .hero-copy{display:grid;gap:10px;margin-top:4px}
-.hero p.hook{font:400 clamp(1.25rem,2.6vw,1.7rem)/1.2 var(--display);color:#FFFFFF;margin:0}
+h1.h2like{font-size:clamp(1.7rem,4vw,2.4rem)}
+.subpage>section:first-child{border-top:0}
+.page-head{background:linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.7)),url("assets/img/house/great-room.jpg") center/cover no-repeat,#000;color:#FFFFFF;border-top:0;padding-block:clamp(48px,8vw,84px)}
+.page-head .eyebrow{color:#3FCF9E}
+.page-head h1{font-size:clamp(2.2rem,7vw,4.2rem);margin-top:10px}
+.page-head p{margin-top:14px;color:#D6D9DA;font-size:1.1rem}
+.hero p.pre{font:500 clamp(.85rem,1.6vw,1rem)/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#3FCF9E;margin:0 0 -8px}
+.hero p.hook{font:500 clamp(.72rem,1.3vw,.85rem)/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#D6D9DA;margin:0}
 .hero .hero-copy p.idc{margin:0;font:600 clamp(1.05rem,2vw,1.3rem)/1.35 var(--body,"Figtree",sans-serif);color:#FFFFFF;letter-spacing:.01em}
 .hero p.wrong{font:italic 600 clamp(1.05rem,2vw,1.3rem)/1.35 var(--body,"Figtree",sans-serif);color:#3FCF9E;margin:0}
 .hero .wrap>.eyebrow{margin-top:6px;color:#3FCF9E;opacity:1}
@@ -437,6 +497,8 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 .why-grid{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:16px;align-items:stretch}
 .why-card{border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:26px 24px;background:rgba(255,255,255,.04);display:grid;align-content:start;gap:12px}
 .why-card h3{font:400 1.35rem/1.15 var(--display);margin:0;color:#FFFFFF}
+.ob-apply{margin:26px 0 0;font:400 clamp(1.2rem,2.4vw,1.6rem)/1.3 var(--display)}
+.ob-apply a{color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .why-card p{margin:0;color:#E4E2EE;font-size:1.05rem;line-height:1.5}
 .why-n{font:500 .8rem/1 var(--mono);letter-spacing:.14em;color:#3FCF9E}
 .why-big{background:linear-gradient(160deg,rgba(155,93,229,.28),rgba(63,207,158,.12));border-color:rgba(185,140,255,.5)}
@@ -471,6 +533,28 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 .found .eyebrow{color:#3FCF9E}
 .found-q{font-family:var(--display);font-size:clamp(1.1rem,2.6vw,1.5rem);line-height:1.2;max-width:none}
 .found .btn{text-decoration:none;display:inline-block;background:#3FCF9E;color:#0B0B0B}
+.collab-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:clamp(16px,3vw,36px)}
+.collab-row>*{display:flex;align-items:center;justify-content:center;height:56px;width:clamp(96px,11vw,140px)}
+.collab-row img{max-height:36px;max-width:100%;width:auto;height:auto;object-fit:contain}
+.collab-row img.sq{max-height:56px}
+.collab-more{font:500 .75rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#0A7D5E;text-decoration:none}
+.collab-more:hover{text-decoration:underline}
+.sponsor-foot__label{font:500 .75rem/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:#0A7D5E}
+.page-only{display:none}.subpage .page-only{display:block}
+.p-role{display:block;font:500 .72rem/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;margin-top:8px}
+.logo-grid figure{margin:0;display:grid;justify-items:center;align-content:center;height:auto;min-height:150px}
+.logo-grid figure{display:grid!important;grid-template-rows:96px auto;align-items:center;justify-items:center;gap:10px;padding:22px 16px 18px!important;height:auto!important}
+.logo-grid figure>a,.logo-grid figure>span{display:flex;align-items:center;justify-content:center;width:100%;height:96px}
+.logo-grid figure img{height:84px!important;max-height:84px;max-width:min(240px,100%)!important;width:auto!important;object-fit:contain}
+.logo-grid figure{justify-items:stretch!important}
+.logo-grid figure .p-role{margin:0;align-self:end}
+.logo-grid.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:66%}
+@media(max-width:700px){.logo-grid.two{max-width:none}}
+.sponsor-cta{margin-top:28px;padding:22px 24px;border:2px dashed var(--rock);border-radius:18px;display:grid;gap:6px}
+.sponsor-cta h3{margin:0;font:400 1.4rem/1.15 var(--display)}
+.sponsor-cta p{margin:0;color:var(--muted);max-width:62ch}
+.sponsor-cta p a{color:var(--rock);font-weight:700}
+.sponsor-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
 .collab-banner{background:#FFFFFF;border-top:0;padding-block:clamp(32px,5vw,48px)}
 .collab-banner .wrap{display:grid;gap:22px;justify-items:center;text-align:center}
 .collab-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:clamp(24px,5vw,64px)}
@@ -487,14 +571,69 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 .onepager:hover{background:rgba(0,0,0,.04)}
 </style>
 <link rel="stylesheet" href="assets/css/lines.css">
+<style>
+/* Instagram follower tracker (data: assets/data/ig-followers.json, saved daily by .github/workflows/ig-followers.yml) */
+.igt-card{margin-top:28px;border:1px solid var(--line);border-radius:18px;background:var(--surface);padding:clamp(18px,3vw,28px);display:grid;gap:22px}
+.igt-top{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:flex-end;justify-content:space-between}
+.igt-num{font:400 clamp(3rem,10vw,5.4rem)/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.igt-lbl{font:500 .78rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.igt-stats{display:flex;gap:28px;flex-wrap:wrap}
+.igt-stats b{display:block;font:700 1.4rem/1.1 var(--body);font-variant-numeric:tabular-nums}
+.igt-goal{display:grid;gap:8px}
+.igt-bar{height:12px;border-radius:999px;background:var(--line);overflow:hidden}
+.igt-bar i{display:block;height:100%;width:0;border-radius:999px;background:var(--rock);transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.igt-goal p{font-size:.95rem;color:var(--muted)}
+.igt-chart{position:relative}
+.igt-chart svg{display:block;width:100%;height:auto;overflow:visible}
+.igt-chart .grid line{stroke:var(--line);stroke-width:1}
+.igt-chart .ax{font:500 11px var(--mono);fill:var(--muted)}
+.igt-chart .ln{fill:none;stroke:var(--rock);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.igt-chart .ar{fill:var(--rock);opacity:.12}
+.igt-chart .cross{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 3}
+.igt-chart .dot{fill:var(--rock);stroke:var(--surface);stroke-width:2}
+.igt-tip{position:absolute;pointer-events:none;transform:translate(-50%,-115%);background:var(--fg);color:var(--bg);font:500 .82rem/1.3 var(--body);padding:6px 10px;border-radius:8px;white-space:nowrap}
+.igt-tip b{font-variant-numeric:tabular-nums}
+.igt-empty{color:var(--muted)}
+.igt-table summary{cursor:pointer;font:500 .8rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.igt-table table{margin-top:10px;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.95rem}
+.igt-table th,.igt-table td{text-align:left;padding:4px 18px 4px 0;border-bottom:1px solid var(--line)}
+.igt-table td:last-child,.igt-table th:last-child{text-align:right}
+.igt-map{display:grid;gap:14px;border-top:1px solid var(--line);padding-top:22px}
+.igt-map-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px}
+.igt-map-head h3{margin:0;font:400 1.4rem/1.1 var(--display)}
+.igt-map-wrap{position:relative}
+.igt-map-svg svg{display:block;width:100%;height:auto}
+.igt-map-svg path{fill:var(--line);stroke:var(--surface);stroke-width:.6;transition:opacity .2s}
+.igt-map-svg path[data-n]{cursor:pointer}
+.igt-map-svg path[data-n]:hover{stroke:var(--fg);stroke-width:1.2}
+.igt-legend{display:flex;align-items:center;gap:10px;font:500 .72rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.igt-legend i{width:140px;height:10px;border-radius:999px;background:linear-gradient(90deg,color-mix(in oklab,var(--rock) 22%,var(--surface)),var(--rock))}
+.igt-cities{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px 20px;counter-reset:c}
+.igt-cities li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:6px 0;font-size:.95rem;counter-increment:c}
+.igt-cities li::before{content:counter(c);font:500 .75rem/1.6 var(--mono);color:var(--muted);min-width:1.6em}
+.igt-cities li span{flex:1}
+.igt-cities b{font-variant-numeric:tabular-nums}
+.watch{background:#07060F;color:#FFFFFF;border-top:0;padding-block:clamp(36px,6vw,64px)}
+.watch .wrap{display:grid;gap:18px;justify-items:center;text-align:center}
+.watch .eyebrow{color:#3FCF9E}
+.watch-frame{position:relative;width:100%;max-width:960px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 20px 60px rgba(0,0,0,.55),0 0 0 1px rgba(63,207,158,.25)}
+.watch-frame img,.watch-frame iframe,.watch-frame video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;border:0;background:#000}
+.watch-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border:0;padding:0 0 11.25%;background:transparent;cursor:pointer}
+.watch-play span{width:clamp(64px,10vw,96px);height:clamp(64px,10vw,96px);border-radius:50%;display:grid;place-items:center;background:rgba(11,11,11,.55);border:2px solid #FFFFFF;backdrop-filter:blur(4px);transition:transform .2s,background .2s}
+.watch-play:hover span,.watch-play:focus-visible span{transform:scale(1.08);background:#0A7D5E}
+.watch-play svg{width:38%;height:38%;margin-left:6%;fill:#FFFFFF}
+.watch-frame.playing .watch-play,.watch-frame.playing img{display:none}
+.watch p{margin:0;color:#B9C7C2;font-size:.95rem}
+</style>
 </head>
 <body>
 <header class="hero">
   <svg class="mesa" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#000000" d="M0 90V62h90l20-22h130l14 18h120l30-40h160l22 30h80l18-14h200l26 26h120l30-20h140V90z"/></svg>
   <div class="wrap">
+    <p class="pre">Comedy Lab Sedona</p>
     <div class="logo">
       
-      <div class="logo-words"><span class="by">Comedy Lab Sedona presents</span><div class="title-row"><svg viewBox="0 0 140 140" role="img" aria-label="The Wonderverse logo: a planet circled by five orbiting dimensions">
+      <div class="logo-words"><div class="title-row"><svg viewBox="0 0 140 140" role="img" aria-label="The Wonderverse logo: a planet circled by five orbiting dimensions">
         <defs><linearGradient id="dm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3FD6CF"/><stop offset=".55" stop-color="#14A37F"/><stop offset="1" stop-color="#0A4F3E"/></linearGradient><clipPath id="globe"><circle cx="70" cy="70" r="40"/></clipPath></defs>
         <ellipse cx="70" cy="70" rx="64" ry="20" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity=".55" transform="rotate(-18 70 70)"/>
         <circle cx="70" cy="70" r="40" fill="url(#dm)"/>
@@ -513,31 +652,39 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
       </svg><h1>The Wonderverse</h1></div><span class="tagline">Comedy From Every Dimension.</span></div>
     </div>
     <div class="hero-copy">
-      <p class="idc">ETs. Angels. Ascended Masters. Dead Grandparents.</p>
-      <p class="hook">9 Comedians. 48 Hours. No Scripts. One house in Sedona.</p>
-      <p class="wrong">What could possibly go wrong?</p>
+      <p class="hook">A Dream Machine Project · Sedona, Arizona · March 2027</p>
     </div>
-    <div class="eyebrow">March 2027 · A Dream Machine Experiment</div>
     <a class="ig-hero" href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg>Follow @comedylabsedona</a>
   </div>
 </header>
 <div class="tile-band" aria-hidden="true"></div>
-<section class="collab-banner" aria-label="Year One Collaborators"><div class="wrap">
-  <div class="eyebrow">Year One Collaborators</div>
-  <div class="collab-logos">
-    <a href="https://thedreammachine.org" target="_blank" rel="noopener"><img src="assets/img/collab/dream-machine.png" alt="The Dream Machine" width="887" height="233" style="height:54px"></a>
-    <a href="https://www.sedonaaz.gov" target="_blank" rel="noopener"><img src="assets/img/collab/city-of-sedona.png" alt="City of Sedona" width="227" height="189" style="height:96px"></a>
-    <a href="https://humankind.center" target="_blank" rel="noopener"><img src="assets/img/collab/humankind.png" alt="Humankind, humankind.center" width="214" height="215" style="height:100px"></a>
-    <a href="https://sedonaqc.org/" target="_blank" rel="noopener"><img src="assets/img/collab/sedona-quantum-consciousness.png" alt="Sedona Quantum Consciousness" width="290" height="261" style="height:100px"></a>
+<section class="collab-banner" aria-label="Partners and collaborators"><div class="wrap">
+  <div class="collab-row">
+    <span><img class="sq" src="assets/img/collab/yoduh-capital-icon.png" alt="Yoduh Capital" width="480" height="480"></span>
+    <a href="https://thedreammachine.org" target="_blank" rel="noopener"><img src="assets/img/collab/dream-machine.png" alt="The Dream Machine" width="887" height="233"></a>
+    <a href="https://www.sedonaaz.gov" target="_blank" rel="noopener"><img class="sq" src="assets/img/collab/city-of-sedona.png" alt="City of Sedona" width="227" height="189"></a>
+    <a href="https://humankind.center" target="_blank" rel="noopener"><img class="sq" src="assets/img/collab/humankind.png" alt="Humankind, humankind.center" width="480" height="243"></a>
+    <a href="https://sedonaqc.org/" target="_blank" rel="noopener"><img class="sq" src="assets/img/collab/sedona-quantum-consciousness.png" alt="Sedona Quantum Consciousness" width="290" height="261"></a>
+    <a href="https://www.lightnet.org" target="_blank" rel="noopener"><img src="assets/img/collab/lightnet.png" alt="LightNet" width="600" height="142"></a>
   </div>
+  <a class="collab-more" href="partners.html">Partners &amp; sponsors →</a>
 </div></section>
 
 <main>
+<section id="watch" class="watch" aria-labelledby="watch-h"><div class="wrap">
+  <div class="eyebrow" id="watch-h">Watch · 60 seconds</div>
+  <div class="watch-frame" id="watch-frame" data-yt="" data-src="assets/video/wonderverse-explainer.mp4?v=27"><!-- To play from YouTube instead: put the video ID in data-yt (e.g. data-yt="dQw4w9WgXcQ") and delete assets/video/ -->
+    <img src="assets/img/explainer-poster.jpg" alt="The Wonderverse: 9 comedians, 1 house, 48 hours" width="1280" height="720" loading="lazy">
+    <button class="watch-play" type="button" aria-label="Play the Wonderverse explainer video"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></button>
+  </div>
+  <script>(function(){var f=document.getElementById('watch-frame'),id=f.dataset.yt;f.querySelector('.watch-play').addEventListener('click',function(){var e;if(id){e=document.createElement('iframe');e.src='https://www.youtube.com/embed/'+encodeURIComponent(id)+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';e.title='The Wonderverse explainer video';e.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';e.allowFullscreen=true;}else{e=document.createElement('video');e.src=f.dataset.src;e.controls=true;e.playsInline=true;e.autoplay=true;e.setAttribute('aria-label','The Wonderverse explainer video');}f.appendChild(e);f.classList.add('playing');if(e.play)e.play();});})();</script>
+</div></section>
+
 <section id="why" class="why" aria-labelledby="why-h"><div class="wrap">
   <div class="why-head"><div class="eyebrow">The big question</div><h2 id="why-h">Why improv?<br><span>Why now?</span></h2></div>
   <div class="why-grid">
-    <div class="why-card"><span class="why-n">01</span><h3>Reality is having a weird year</h3><p>AI is challenging what it means to be conscious. ET arrival is becoming a serious conversation. Even life and death are up for debate.</p></div>
-    <div class="why-card why-big"><span class="why-n">02</span><h3>What if it’s all real? Now what?</h3>
+    <div class="why-card"><span class="why-n">01</span><h3>Reality is having a weird year.</h3><p>AI is challenging what it means to be conscious. ET arrival is becoming a serious conversation. Even life and death are up for debate.</p></div>
+    <div class="why-card why-big"><span class="why-n">02</span><h3>What if it’s all real?<br>Now what?</h3>
       <ul class="why-ifs"><li>What if your dead grandmother has opinions about your dating life?</li><li>What if an extraterrestrial needs a driver’s license?</li><li>What if enlightenment comes with customer service?</li></ul></div>
     <div class="why-card why-punch"><span class="why-n">03</span><p>We’re sneaking radical ideas into the world’s social feeds, <strong>one 60-second laugh at a time.</strong></p>
       <ul class="feed-rows"><li><a class="feed-acct" href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener" style="--c:#E1306C"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span>Instagram</span></a><span class="feed-go"><a href="feed.html?p=instagram#place">Place</a><a href="feed.html?p=instagram#time">Time</a><a href="feed.html?p=instagram#meaning">Meaning</a><a href="feed.html?p=instagram#people-sec">People</a></span></li><li><a class="feed-acct" href="https://www.tiktok.com/@comedylabsedona" target="_blank" rel="noopener" style="--c:#25F4EE"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 3h3a4.5 4.5 0 0 0 4 4v3a7.5 7.5 0 0 1-4-1.2V15a6 6 0 1 1-6-6v3.2a2.8 2.8 0 1 0 3 2.8z"/></svg><span>TikTok</span></a><span class="feed-go"><a href="feed.html?p=tiktok#place">Place</a><a href="feed.html?p=tiktok#time">Time</a><a href="feed.html?p=tiktok#meaning">Meaning</a><a href="feed.html?p=tiktok#people-sec">People</a></span></li><li><a class="feed-acct" href="https://www.youtube.com/@comedylabsedona" target="_blank" rel="noopener" style="--c:#FF3B30"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9v6l5-3z" fill="#07060F"/></svg><span>YouTube</span></a><span class="feed-go"><a href="feed.html?p=youtube#place">Place</a><a href="feed.html?p=youtube#time">Time</a><a href="feed.html?p=youtube#meaning">Meaning</a><a href="feed.html?p=youtube#people-sec">People</a></span></li></ul>
@@ -550,15 +697,15 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
     <circle cx="100" cy="100" r="96" fill="url(#mg)"/><circle cx="72" cy="70" r="16" fill="#D8CEAE" opacity=".55"/><circle cx="128" cy="118" r="22" fill="#D8CEAE" opacity=".45"/><circle cx="86" cy="140" r="9" fill="#D8CEAE" opacity=".5"/><circle cx="140" cy="66" r="7" fill="#D8CEAE" opacity=".5"/></svg>
   <svg class="stars" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice"><g fill="#FFFFFF" opacity=".45"><circle cx="80" cy="70" r="2"/><circle cx="240" cy="160" r="1.5"/><circle cx="410" cy="60" r="2.2"/><circle cx="560" cy="210" r="1.4"/><circle cx="700" cy="90" r="1.8"/><circle cx="860" cy="260" r="1.5"/><circle cx="1010" cy="140" r="2"/><circle cx="1140" cy="330" r="1.6"/><circle cx="150" cy="420" r="1.6"/><circle cx="330" cy="520" r="2"/><circle cx="620" cy="470" r="1.5"/><circle cx="930" cy="540" r="2"/><circle cx="1090" cy="470" r="1.4"/><circle cx="480" cy="340" r="1.2"/></g><g fill="#A9874E" opacity=".5"><path d="M300 300l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M980 380l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z"/><path d="M760 40l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g></svg>
 </div><div class="wrap">
-  <div class="stack"><div class="eyebrow">Irresistible prompts</div><h2>Opening Lines</h2><p>Every clip starts with an absurd, irresistible opening line. Vote up your favorites or add your own. The top lines go into a hat, and during the house weekend the comedians pull them out one at a time and run with whatever they get. 🎩</p></div>
+  <div class="stack"><div class="eyebrow">Irresistible prompts</div><h2>Opening Lines</h2><p>Many clips start with an absurd, irresistible opening line. Here are the crowd favorites so far. Vote them up or down, or add your own. The best ones go in the hat. 🎩</p></div>
   <div class="lw" style="display:grid;gap:22px;margin-top:28px">
-    <div class="tabs" role="tablist" aria-label="Sort lines">
+    <div class="tabs" role="tablist" aria-label="Sort lines" hidden>
       <button role="tab" aria-selected="true" data-sort="top">Top</button>
       <button role="tab" aria-selected="false" data-sort="new">New</button>
     </div>
     <p class="lw-note" id="preview" hidden>Preview mode: votes and lines are saved only in this browser until the shared database is connected.</p>
-    <ol class="list" id="list" data-limit="5" aria-live="polite"></ol>
-    <p><a class="btn" href="lines.html">See all lines →</a></p>
+    <ol class="list" id="list" data-limit="6" aria-live="polite"></ol>
+    <p class="lw-more"><a class="btn" href="lines.html">Vote on all the lines →</a></p>
     <form class="add" id="add" autocomplete="on">
       <label for="text">Add a line</label>
       <textarea id="text" name="text" maxlength="280" required placeholder="My dead grandmother showed up in my kitchen last night and…"></textarea>
@@ -617,17 +764,43 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
     <div class="slot in star"><div class="pic" data-alter="master" tabindex="0" aria-label="Lori Creevay: hover or tap for their cosmic alter ego"><img class="portrait" src="assets/img/lori-creevay-tight.jpg" alt="Lori Creevay" width="720" height="720" loading="lazy"><svg class="alter" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="a-am" cx=".47" cy=".31" r=".7"><stop offset="0" stop-color="#FFF3FF"/><stop offset=".35" stop-color="#C9A2FF"/><stop offset="1" stop-color="#3A1670"/></radialGradient></defs><linearGradient id="l-fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000"/><stop offset=".1" stop-color="#fff"/></linearGradient><mask id="l-m" maskContentUnits="userSpaceOnUse"><rect x="0" y="14" width="100" height="86" fill="url(#l-fade)"/></mask><rect width="100" height="100" fill="url(#a-am)"/><g stroke="#FFFFFF" stroke-width=".6" opacity=".45"><line x1="47" y1="31" x2="122.0" y2="31.0"/><line x1="47" y1="31" x2="112.0" y2="68.5"/><line x1="47" y1="31" x2="84.5" y2="96.0"/><line x1="47" y1="31" x2="47.0" y2="106.0"/><line x1="47" y1="31" x2="9.5" y2="96.0"/><line x1="47" y1="31" x2="-17.9" y2="68.5"/><line x1="47" y1="31" x2="-28.0" y2="31.0"/><line x1="47" y1="31" x2="-18.0" y2="-6.5"/><line x1="47" y1="31" x2="9.5" y2="-33.9"/><line x1="47" y1="31" x2="47.0" y2="-44.0"/><line x1="47" y1="31" x2="84.5" y2="-34.0"/><line x1="47" y1="31" x2="111.9" y2="-6.5"/></g><image href="assets/img/cut/lori.png?v=2" x="7" y="14" width="86" height="86" mask="url(#l-m)"/><circle cx="48.5" cy="35" r="3" fill="#E9D5FF" opacity=".5"/><circle cx="48.5" cy="35" r="1.4" fill="#B26BFF" style="filter:drop-shadow(0 0 2px #fff)"/></svg></div><div class="info"><span class="n">04 · Comedian</span><h3>Lori Creevay</h3><div class="socials"><a href="" target="_blank" rel="noopener" aria-label="Lori Creevay on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><a href="" target="_blank" rel="noopener" aria-label="Lori Creevay on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 3h3a4.5 4.5 0 0 0 4 4v3a7.5 7.5 0 0 1-4-1.2V15a6 6 0 1 1-6-6v3.2a2.8 2.8 0 1 0 3 2.8z"/></svg></a><a href="" target="_blank" rel="noopener" aria-label="Lori Creevay on YouTube Shorts"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9v6l5-3z" fill="#0B0B0B"/></svg></a></div><span class="tag">Confirmed</span></div></div>
     <div class="slot wild x2"><span class="n">Audience seat</span><h3>The audience seat: you?</h3><span class="bio">One seat goes to someone from the audience: a stay in the house March 7 to 10, plus $400. Send us a 60-second clip to apply. <a href="seat.html">Apply →</a></span><span class="tag">Audience pick</span></div>
   </div>
-  <div class="openbook" id="open-book">
-    <div class="stack"><div class="eyebrow">The open book · watch it evolve</div><h3 style="margin:0;font:400 1.6rem/1.1 var(--display)">Who we're reaching out to</h3><p>We're curating the rest of the house in the open. These are the people and groups we're inviting. Nobody on this list has said yes yet, so check back and watch it change. Know someone who belongs here? <a href="seat.html">Suggest them →</a></p></div>
+  <div class="openbook" id="open-book" hidden><!-- Most Wanted hidden for now (Zenka, Dec 24); votes kept in Supabase -->
+    <div class="stack"><div class="eyebrow">The open book · watch it evolve</div><h3 style="margin:0;font:400 1.6rem/1.1 var(--display)">The Comedy Lab Most Wanted</h3><p>We're curating the rest of the house in the open. These are the people and groups we're inviting. Vote them up or down to tell us who you most want in the house. Watch it evolve on <a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.youtube.com/@comedylabsedona" target="_blank" rel="noopener">YouTube</a>. Know someone who belongs here? <a href="seat.html">Suggest them →</a></p></div>
     <div class="ob-grid">
       <div class="ob-col"><h4>Dream reaches · reaching out</h4><ul><li><b>Jim Carrey</b></li><li><b>Amy Poehler</b></li><li><b>Adam Sandler</b></li><li><b>Kevin James</b></li><li><b>Cheri Oteri</b></li><li><b>Duncan Trussell</b></li><li><b>Pete Holmes</b></li><li><b>Kyle Cease</b></li><li><b>Maria Bamford</b></li></ul></div>
-      <div class="ob-col"><h4>Improv comedians · reaching out</h4><ul><li><b>Jef Rawls</b><span>Phoenix · JesterZ</span></li><li><b>Justin Lukasewicz</b><span>Tucson · Tucson Improv Movement</span></li><li><b>Michael Areinoff</b><span>Tucson · Tucson Improv Movement</span></li><li><b>Ashley Ward</b><span>Los Angeles · Baby Wants Candy</span></li><li><b>Jessica McKenna</b><span>Los Angeles · Off Book</span></li><li><b>Zach Reino</b><span>Los Angeles · Off Book</span></li><li><b>Brent Pella</b><span>Los Angeles</span></li></ul></div>
       <div class="ob-col"><h4>Theaters &amp; troupes · reaching out</h4><ul><li><b>The Second City</b><span>Chicago &amp; Hollywood</span></li><li><b>Flagstaff Improv</b><span>Flagstaff · with Paul from Belfast, One Last Time, French Knife</span></li><li><b>NAUghty Bits</b><span>Flagstaff · NAU</span></li><li><b>Bridge Improv Theater</b><span>Mesa</span></li><li><b>Neighborhood Comedy Theatre</b><span>Mesa</span></li><li><b>JesterZ Improv Comedy</b><span>Gilbert</span></li><li><b>The Torch Theatre</b><span>Phoenix</span></li><li><b>From The Top</b><span>Tucson</span></li><li><b>Not Burnt Out Just Unscrewed</b><span>Tucson</span></li><li><b>Tucson Improv Movement</b><span>Tucson</span></li><li><b>Baby Wants Candy / Shamilton</b><span>Los Angeles</span></li><li><b>Upright Citizens Brigade</b><span>Los Angeles</span></li><li><b>The Groundlings</b><span>Los Angeles</span></li><li><b>The Pack Theater</b><span>Los Angeles</span></li><li><b>Westside Comedy Theater</b><span>Santa Monica</span></li><li><b>LA Connection Comedy Theater</b><span>Los Angeles</span></li></ul></div>
+      <div class="ob-col"><h4>Improv comedians · curating</h4><ul><li><b>Jef Rawls</b><span>Phoenix · JesterZ</span></li><li><b>Justin Lukasewicz</b><span>Tucson · Tucson Improv Movement</span></li><li><b>Michael Areinoff</b><span>Tucson · Tucson Improv Movement</span></li><li><b>Ashley Ward</b><span>Los Angeles · Baby Wants Candy</span></li><li><b>Jessica McKenna</b><span>Los Angeles · Off Book</span></li><li><b>Zach Reino</b><span>Los Angeles · Off Book</span></li><li><b>Brent Pella</b><span>Los Angeles</span></li></ul></div>
     </div>
+    <p class="ob-apply">One seat in the house is for you, the audience. Funny friend? Funny you? <a href="seat.html">Apply for the house →</a></p>
   </div>
-  <div class="stack" style="margin-top:40px"><div class="eyebrow">Behind the camera</div><h3 style="margin:0;font:400 1.6rem/1.1 var(--display)">The crew</h3><p>The crew turns the chaos into clips. One editor seat is still open.</p></div>
+  <div class="stack" style="margin-top:40px"><div class="eyebrow">Behind the camera</div><h3 style="margin:0;font:400 1.6rem/1.1 var(--display)">The crew</h3><p>The crew turns the chaos into clips: two editors, a director and a producer. Two editor positions are open.</p></div>
   <div class="board crew">
-    <div class="slot wild x2"><span class="n">Editor</span><h3>Your name here</h3><span class="bio"><a href="seat.html">Want this seat? →</a></span><span class="tag">Open</span></div>
+    <div class="slot wild x2"><span class="n">Editors · 2 open</span><h3>Your name here</h3><span class="bio"><a href="seat.html">Want this seat? →</a></span><span class="tag">Open</span></div>
+  </div>
+</div></section>
+
+<section id="followers" data-hide-empty hidden><!-- hidden for now (Zenka, Dec 18); data still collected daily --><div class="wrap">
+  <div class="stack"><div class="eyebrow">Live from Instagram · @comedylabsedona</div><h2>Watch the crowd grow</h2>
+  <p>Every follower is part of the experiment. Here's how many of you are along for the ride, updated daily.</p></div>
+  <div class="igt-card" id="igt" data-src="assets/data/ig-followers.json">
+    <div class="igt-top">
+      <div><div class="igt-num" id="igt-num" aria-live="polite">…</div><div class="igt-lbl">Followers on Instagram</div></div>
+      <div class="igt-stats" id="igt-stats" hidden>
+        <div><b id="igt-week">+0</b><span class="igt-lbl">Last 7 days</span></div>
+        <div><b id="igt-all">+0</b><span class="igt-lbl" id="igt-all-lbl">Since we started</span></div>
+      </div>
+      <a class="btn" href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener">Follow @comedylabsedona ↗</a>
+    </div>
+    <div class="igt-goal" id="igt-goal" hidden><div class="igt-bar" role="progressbar" aria-label="Progress to the next follower goal" aria-valuemin="0" id="igt-bar"><i></i></div><p id="igt-goal-txt"></p></div>
+    <div class="igt-chart" id="igt-chart" hidden></div>
+    <p class="igt-empty" id="igt-empty" hidden>The count starts soon. Follow now and be one of the first.</p>
+    <div class="igt-map" id="igt-map" hidden>
+      <div class="igt-map-head"><h3>Where the crowd is</h3><p class="igt-lbl" id="igt-map-sub">Followers by country</p></div>
+      <div class="igt-map-wrap"><div class="igt-map-svg" id="igt-map-svg"></div><div class="igt-tip" hidden></div></div>
+      <div class="igt-legend" aria-hidden="true"><span>Fewer</span><i></i><span>More</span></div>
+      <ol class="igt-cities" id="igt-cities" hidden></ol>
+    </div>
+    <details class="igt-table" id="igt-table" hidden><summary>See the numbers</summary><table><thead><tr><th scope="col">Date</th><th scope="col">Followers</th></tr></thead><tbody></tbody></table></details>
   </div>
 </div></section>
 
@@ -650,42 +823,30 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
   </form>
 </div></section>
 
-<section id="experiment"><div class="wrap">
-  <div class="stack"><div class="eyebrow">A Dream Machine project · Year 1</div><h2>The Experiment</h2>
-  <p style="max-width:62ch;margin:0;color:var(--muted)">Year 1 is a prototype. Here's what we're doing right now.</p></div>
-  <a class="onepager" href="assets/the-wonderverse-one-pager.pdf" target="_blank" rel="noopener"><img src="assets/img/one-pager-thumb.jpg" alt="" width="425" height="550" loading="lazy"><div><b>The Wonderverse one-pager</b><span>The whole experiment on one page, ready to print or share. <em>Download the PDF</em></span></div></a>
-  <div class="xp"><span class="xp-tag">Experiment 1</span><span class="xp-sub">The house weekend · March 2027</span></div>
-  <ol class="exp">
-    <li><b>🏡 One house</b><span>Twin Pines in Munds Park, above Sedona, March 7 to 10, 2027.</span></li>
-    <li><b>🎤 Nine comedians, three crew</b><span>One roof, 48 hours, making comedy as a team.</span></li>
-    <li><b>✍️ Opening lines, picked by you</b><span>You vote on the lines that start the clips, and add your own.</span></li>
-    <li><b>🎬 60-second clips</b><span>Short, strange and made for Instagram, TikTok and YouTube Shorts.</span></li>
-    <li><b>🍿 The showing at Humankind</b><span>Every clip on the big screen, plus live improv. Saturday, March 13, 2027, 8 to 10pm at <a href="https://humankind.center" target="_blank" rel="noopener">Humankind.center</a>.</span></li>
-    <li hidden><b>📊 <a href="fund.html">An open budget</a></b><span>Funded by the City of Sedona, LightNet and people like you, with every dollar accounted for.</span></li>
-  </ol>
-  <div class="save" id="results">
-    <div class="save__date" aria-hidden="true"><span>Mar</span><b>13</b><span>2027</span></div>
-    <a class="save__logo" href="https://humankind.center" target="_blank" rel="noopener"><img src="assets/img/collab/humankind-dark.png" alt="Humankind, humankind.center" width="338" height="287" loading="lazy"></a>
-    <div class="save__body"><div class="eyebrow">Save the date · Results night</div>
-      <h3>See the clips. Watch it live.</h3>
-      <p>Every clip from the house weekend on the big screen, plus live improv from the comedians. Saturday, March 13, 2027, 8 to 10pm at <a href="https://humankind.center" target="_blank" rel="noopener">Humankind.center</a>.</p>
-      <div class="cta-row"><!-- Tickets: put the ticket link in href and remove "hidden". --><a class="btn" href="#" hidden>Get tickets</a><span class="save__soon">Tickets soon</span><a class="btn ghost" href="assets/comedy-lab-results-night.ics" download>Add to calendar</a><a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Comedy+Lab+Results+Night&amp;dates=20270314T030000Z/20270314T050000Z&amp;details=See+every+clip+from+the+Comedy+Lab+house+weekend%2C+plus+live+improv.+comedylabsedona.com&amp;location=Humankind.center" target="_blank" rel="noopener">Google Calendar</a></div>
-    </div>
+<section id="how" class="dark-black"><div class="wrap">
+  <div class="stack"><div class="eyebrow">How it works</div><h2>One house. 48 hours.<br>Comedy from every dimension.</h2></div>
+  <div class="how">
+    <div><b>1 · One house</b><h3>13 people, one roof, 48 hours</h3><p>Nine comedians, two editors, a director and a producer move into Twin Pines in Munds Park, above Sedona, <strong>March 7 to 10, 2027</strong>, and make comedy as a team. Many rounds open with an <a href="#prompts">opening line from you</a>. The team turns it into a clip of 60 seconds or less for Instagram, TikTok and YouTube Shorts.</p></div>
+    <div><b>2 · The reveal</b><h3>Live Clip Reveal at Humankind</h3><p>Every clip from the house premieres on the big screen at Humankind.center, plus live improv from the comedians. <strong>Friday, March 12, 2027, 8 to 10pm</strong>.</p><a class="d-btn-go" href="#results">Save the date →</a></div>
+    <div><b>3 · The crowd joins in</b><h3>Your turn: make a clip, win $1,200</h3><p>The Crowd Round opens at the premiere, <strong>March 12, 2027</strong>. Grab one of our <a href="#prompts">opening lines</a>, film your own 60-second clip and go for the <strong>$1,200 prize</strong>. Funny friends welcome, first-timers too. Clips are in by <strong>June 13, 2027</strong>.</p></div>
   </div>
-  <div class="xp x2"><span class="xp-tag">Experiment 2</span><span class="xp-sub">The contest and the bounties</span></div>
-  <div class="exp2 x2"><div class="eyebrow">Coming next</div>
-    <h3>You play along</h3>
-    <p>When the clips go out, it's your turn. 🏆 Take one of our opening lines, film your own 60-second clip and compete for the $1,200 bounty for the winning clip.</p></div>
-  <div class="xp x3"><span class="xp-tag">Experiment 3</span><span class="xp-sub">2028 and beyond</span></div>
-  <div class="xp-card x3"><p>🌎 Repeat in 2028 and expand to other houses and cities.</p></div>
+  <ol class="dates" aria-label="Key dates">
+    <li><div class="d-date"><span class="d-mo">Mar</span><span class="d-day">7–10</span></div><div class="d-what"><b>The House</b><span>The team of 13 moves in · Munds Park, above Sedona</span></div></li>
+    <li class="d-hot" id="results"><div class="d-date"><span class="d-mo">Mar</span><span class="d-day">12</span></div><div class="d-what"><b>Live Clip Reveal</b><span>Friday, 8 to 10pm · <a href="https://humankind.center" target="_blank" rel="noopener">Humankind.center</a></span><span class="d-cta"><a class="d-btn" href="https://www.eventbrite.com/e/comedy-lab-sedona-the-wonderverse-live-comedy-film-premiere-tickets-2007199476667" target="_blank" rel="noopener">Get tickets</a><a class="d-btn" href="assets/comedy-lab-results-night.ics" download>Add to calendar</a><a class="d-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Comedy+Lab+Results+Night&amp;dates=20270313T030000Z/20270313T050000Z&amp;details=See+every+clip+from+the+Comedy+Lab+house+weekend%2C+plus+live+improv.+comedylabsedona.com&amp;location=Humankind.center" target="_blank" rel="noopener">Google Calendar</a></span></div></li>
+    <li><div class="d-date"><span class="d-mo">Jun</span><span class="d-day">13</span></div><div class="d-what"><b>Crowd Round</b><span>Open March 12 to June 13 · make a clip, win the $1,200 prize</span><a class="d-link" href="#prompts">Grab an opening line →</a><span class="d-icons" aria-label="Post on Instagram, TikTok or YouTube"><a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><span aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2-2.8V9a6.2 6.2 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4z"/></svg></span><a href="https://www.youtube.com/@comedylabsedona" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.5 12z"/></svg></a></span></div></li>
+  </ol>
+  <a class="premiere-banner" href="https://www.eventbrite.com/e/comedy-lab-sedona-the-wonderverse-live-comedy-film-premiere-tickets-2007199476667" target="_blank" rel="noopener" aria-label="Get tickets on Eventbrite: The Wonderverse live comedy film premiere, Friday March 12, 2027 at Humankind">
+    <img src="assets/premiere-banner.jpg" srcset="assets/premiere-banner-1080.jpg 1080w, assets/premiere-banner.jpg 2160w" sizes="(max-width: 1200px) 100vw, 1200px" width="2160" height="1080" loading="lazy" alt="The Wonderverse live comedy film premiere, Friday March 12 at Humankind, with David Martin, Jesselynn Desmond, Daniel Flynn, Lori Creevay, Alan Steinfeld and Zenka Caro">
+    <span class="pb-cta">Get tickets on Eventbrite →</span>
+  </a>
 </div></section>
 <!-- Paused: the phases with public play-along. Restore by swapping this back in.
 <section id="houses"><div class="wrap">
   <div class="stack"><div class="eyebrow">A Dream Machine project</div><h2>How it grows</h2>
-  <p style="max-width:62ch;margin:0;color:var(- -muted)">Phase 1 is the house in Sedona. Phase 2 opens the game to everyone: play along from wherever you are and compete for the $1,200 bounty. Then the Comedy Lab comes to your city.</p></div>
+  <p style="max-width:62ch;margin:0;color:var(- -muted)">Phase 1 is the house in Sedona. Phase 2 opens the game to everyone: play along from wherever you are and compete for the $1,200 prize. Then the Comedy Lab comes to your city.</p></div>
   <div class="board houses">
     <div class="slot in"><span class="n">PHASE 1 · NOW</span><h3>Incubation in Sedona</h3><span class="bio">Twin Pines. Nine comedians. 48 hours.</span><span class="tag">Year 1</span></div>
-    <div class="slot maybe"><span class="n">PHASE 2 · PLAY ALONG</span><h3>Your clip, our prompt</h3><span class="bio">Anyone, anywhere: take the month's opening line, film a 60-second clip and compete for the <strong>$1,200 bounty</strong>. Upvoted by you. <a href="#clip">Submit a clip ↓</a></span><a class="unlock" href="#donate"><span class="unlock-k">✂ Unlocks at</span><span class="unlock-v">$6K in Bitcoin</span><span class="unlock-k">Donate to unlock ↓</span></a></div>
+    <div class="slot maybe"><span class="n">PHASE 2 · PLAY ALONG</span><h3>Your clip, our prompt</h3><span class="bio">Anyone, anywhere: take the month's opening line, film a 60-second clip and compete for the <strong>$1,200 prize</strong>. Upvoted by you. <a href="#clip">Submit a clip ↓</a></span><a class="unlock" href="#donate"><span class="unlock-k">✂ Unlocks at</span><span class="unlock-v">$6K in Bitcoin</span><span class="unlock-k">Donate to unlock ↓</span></a></div>
     <div class="slot open"><span class="n">PHASE 3</span><h3>Your city</h3><span class="bio">The Comedy Lab comes to more cities and more houses.</span><span class="tag">Year 2</span></div>
   </div>
 </div></section>
@@ -696,28 +857,25 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
   <div class="stack"><div class="eyebrow">Support the Lab</div><h2>Science Runs on Snacks</h2>
   <p>Your gift feeds the house, fills the prize pot and keeps the experiment running.</p></div>
   <a class="fund-cta" href="fund.html"><span class="eyebrow">Card or crypto</span><b>Fund the Research 🧪</b><span class="cta-coins">💳<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#F7931A"/><g transform="rotate(14 32 32)" fill="#FFFFFF"><rect x="26" y="12" width="3.5" height="8"/><rect x="33" y="12" width="3.5" height="8"/><rect x="26" y="44" width="3.5" height="8"/><rect x="33" y="44" width="3.5" height="8"/><path d="M21 18h15.5c5.5 0 9 2.9 9 7.2 0 3-1.6 5-4.2 5.9 3.4.8 5.7 3.2 5.7 6.8 0 5-3.9 8.1-10 8.1H21v-4.4h3.6V22.4H21zM30 22.4v8h5.4c2.8 0 4.5-1.5 4.5-4s-1.7-4-4.5-4zm0 12.3v9h6c3.1 0 5-1.7 5-4.5s-1.9-4.5-5-4.5z"/></g></svg><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#627EEA"/><path fill="#FFFFFF" fill-opacity=".6" d="M32 8v17.7l15 6.7z"/><path fill="#FFFFFF" d="M32 8 17 32.4l15-6.7z"/><path fill="#FFFFFF" fill-opacity=".6" d="M32 44v12l15-20.8z"/><path fill="#FFFFFF" d="M32 56V44l-15-8.8z"/><path fill="#FFFFFF" fill-opacity=".2" d="m32 41.2 15-8.8-15-6.7z"/><path fill="#FFFFFF" fill-opacity=".6" d="m17 32.4 15 8.8V25.7z"/></svg><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#23292F" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="2"/><path fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" d="M16 17l10.6 10.4a7.7 7.7 0 0 0 10.8 0L48 17M16 47l10.6-10.4a7.7 7.7 0 0 1 10.8 0L48 47"/></svg></span><span>Pay by credit card, Bitcoin, Ethereum or XRP. Sponsor a test subject, stamp the clips, or dare to fund the whole experiment. →</span></a>
-  <p class="also" style="margin-top:20px">Questions about donating? Text <a href="sms:+14242809561">424-280-9561</a> or email <a href="mailto:donations@comedylabsedona.com">donations<wbr>@comedylabsedona.com</a>.</p>
+  <p class="also" style="margin-top:20px">Questions about donating? Text <a href="sms:+14242809561">424-280-9561</a> or email <a href="mailto:team@lightnet.org">team<wbr>@lightnet.org</a>.</p>
 </div></section>
 
-<section id="how" class="dark-black"><div class="wrap">
-  <blockquote class="whatif">What if laughter is the shortest distance between the impossible and the imaginable?</blockquote>
-  <div class="stack"><div class="eyebrow">How it works</div><h2>One house. 48 Hours. Viral Comedy.</h2></div>
-  <div class="how">
-    <div><b>1 · One house</b><h3>12 people, one roof, 48 hours</h3><p>Comedians and editors move into one house together, <strong>March 7 to 10, 2027</strong>, and make comedy as a team.</p></div>
-    <div><b>2 · 60-second clips</b><h3>Often, it starts with a line</h3><p>Many rounds open with an absurd, irresistible prompt. The team turns it into a clip of 60 seconds or less for Instagram, TikTok and YouTube Shorts. We premiere them at Humankind.center on <strong>Saturday, March 13, 2027</strong>.</p><a class="btn" href="#results" style="justify-self:start">Get tickets 🎟️</a></div>
-    <div><b>3 · The crowd joins in</b><h3>Your turn, until June 13</h3><p>After the premiere, anyone can take one of our opening lines, film their own 60-second clip and compete for the <strong>$1,200 bounty</strong>. The contest ends <strong>June 13, 2027</strong>.</p></div>
-  </div>
-</div></section>
 
-<section id="partners"><div class="wrap">
-  <div class="stack"><div class="eyebrow">In partnership with</div><h2>Partners</h2></div>
-  <div class="logo-grid">
-    <a href="https://thedreammachine.org" target="_blank" rel="noopener"><img src="assets/img/collab/dream-machine.png" alt="The Dream Machine" width="887" height="233"></a>
-    <a href="https://www.sedonaaz.gov" target="_blank" rel="noopener"><img src="assets/img/collab/city-of-sedona.png" alt="City of Sedona" width="227" height="189"></a>
-    <a href="https://humankind.center" target="_blank" rel="noopener"><img src="assets/img/collab/humankind.png" alt="Humankind, humankind.center" width="214" height="215"></a>
-    <a href="https://sedonaqc.org/" target="_blank" rel="noopener"><img src="assets/img/collab/sedona-quantum-consciousness.png" alt="Sedona Quantum Consciousness" width="290" height="261"></a>
+
+<section id="partners" class="page-only"><div class="wrap">
+  <div class="stack"><div class="eyebrow">The people making it possible</div><h2>Partners &amp; sponsors</h2><p style="max-width:62ch;margin:0;color:var(--muted)">The Wonderverse happens because these partners said yes. Thank you.</p></div>
+  <div class="eyebrow" style="margin-top:28px">Headline partners</div>
+  <div class="logo-grid three">
+    <figure><span><img src="assets/img/collab/yoduh-capital-icon.png" alt="Yoduh Capital" width="480" height="480"></span></figure>
+    <figure><a href="https://thedreammachine.org" target="_blank" rel="noopener"><img src="assets/img/collab/dream-machine.png" alt="The Dream Machine" width="887" height="233" style="max-width:62%"></a></figure>
+    <figure><a href="https://www.sedonaaz.gov" target="_blank" rel="noopener"><img src="assets/img/collab/city-of-sedona.png" alt="City of Sedona" width="227" height="189"></a></figure>
   </div>
-  <p class="also">Also invited: Joda Capital · And all participants and viewers</p>
+  <div class="eyebrow" style="margin-top:32px">Collaborators</div>
+  <div class="logo-grid two">
+    <figure><a href="https://humankind.center" target="_blank" rel="noopener"><img src="assets/img/collab/humankind.png" alt="Humankind, humankind.center" width="480" height="243"></a></figure>
+    <figure><a href="https://sedonaqc.org/" target="_blank" rel="noopener"><img src="assets/img/collab/sedona-quantum-consciousness.png" alt="Sedona Quantum Consciousness" width="290" height="261"></a></figure>
+  </div>
+  <div class="sponsor-cta"><div class="eyebrow">Support the Lab</div><h3>Science runs on snacks.</h3><p>Fund the whole experiment in one go, or sponsor a piece of it: a comedian, the costume closet, the prize pot. Every dollar is on the open budget. Questions? Write to <a href="mailto:team@lightnet.org">team@lightnet.org</a> and we’ll send you everything.</p><div class="sponsor-btns"><a class="btn" href="fund.html#dare">Buy now 💳</a><a class="btn ghost" href="fund.html">See the open budget →</a></div></div>
   <div class="links">
     <a href="https://fashionlabsedona.com" target="_blank" rel="noopener"><b>48 Hour Fashion Lab ↗</b><span>The Comedy Lab follows the model of Fashion Lab Sedona, where designers turn thrift finds into runway looks in 48 hours. It heads into its 4th year in 2027.</span></a>
     <a href="https://thedreammachine.org" target="_blank" rel="noopener"><b>The Dream Machine ↗</b><span>The Comedy Lab is part of the Dream Machine, a platform that helps people turn dreams into community projects through collaboration and shared resources.</span></a>
@@ -729,14 +887,10 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
   <div class="stack">
     <div class="eyebrow">Join</div>
     <h2>Get in the house</h2>
-    <p>The final comedian seat and one editor seat are still open. Apply for one, or suggest someone who belongs in the house.</p>
+    <p>The audience comedian seat and two editor positions are open. Apply for one, or suggest someone who belongs in the house.</p>
+    <div class="cta-row"><a class="btn" href="seat.html">Apply for a seat →</a><a class="btn ghost" href="seat.html?mode=suggest">Suggest someone</a></div>
   </div>
   <div class="vote-grid solo">
-      <div class="panel seat-cta">
-        <h3>Want a seat in the house?</h3>
-        <p class="hint">Comedians and editors: apply for one of the open seats, or suggest someone who belongs in the house.</p>
-        <div class="cta-row"><a class="btn" href="seat.html">Apply for a seat →</a><a class="btn ghost" href="seat.html?mode=suggest">Suggest someone</a></div>
-      </div>
       <!-- Public clip submissions are paused. Remove "hidden" to bring them back. -->
       <div class="panel" id="clip" hidden>
         <h3>Submit a clip</h3>
@@ -756,41 +910,52 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
   </div>
 </div></section>
 
+<section class="collab-banner sponsor-foot" aria-label="Sponsors"><div class="wrap">
+  <div class="sponsor-foot__label">Presented with</div>
+  <div class="collab-row">
+    <span><img class="sq" src="assets/img/collab/yoduh-capital-icon.png" alt="Yoduh Capital" width="480" height="480"></span>
+    <a href="https://thedreammachine.org" target="_blank" rel="noopener"><img src="assets/img/collab/dream-machine.png" alt="The Dream Machine" width="887" height="233"></a>
+    <a href="https://www.sedonaaz.gov" target="_blank" rel="noopener"><img class="sq" src="assets/img/collab/city-of-sedona.png" alt="City of Sedona" width="227" height="189"></a>
+    <a href="https://humankind.center" target="_blank" rel="noopener"><img class="sq" src="assets/img/collab/humankind.png" alt="Humankind, humankind.center" width="480" height="243"></a>
+    <a href="https://sedonaqc.org/" target="_blank" rel="noopener"><img class="sq" src="assets/img/collab/sedona-quantum-consciousness.png" alt="Sedona Quantum Consciousness" width="290" height="261"></a>
+    <a href="https://www.lightnet.org" target="_blank" rel="noopener"><img src="assets/img/collab/lightnet.png" alt="LightNet" width="600" height="142"></a>
+  </div>
+</div></section>
+
 <footer class="site-foot"><div class="wrap">
   <div class="foot-grid">
     <div class="foot-brand">
       <b class="foot-title">The Wonderverse</b>
-      <p>Comedy From Every Dimension. Comedy Lab Sedona presents The Wonderverse, a Dream Machine project. Year 1: Incubation in Sedona, Arizona.</p>
+      <p>Comedy from every dimension, made in one house in Sedona. Guests from other dimensions welcome.</p>
+      <div class="foot-row"><a class="foot-dm" href="https://thedreammachine.org" target="_blank" rel="noopener"><span>A project of</span><img src="assets/img/collab/dream-machine-dark-bg.png" alt="The Dream Machine" width="876" height="222"></a><span class="foot-social"><a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@comedylabsedona" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.5 12z"/></svg></a></span></div>
     </div>
     <nav aria-label="Explore"><h4>Explore</h4><ul>
-      <li><a href="#how">How it works</a></li>
-      <li><a href="#prompts">Opening lines</a></li>
-      <li><a href="#comedians">Comedians</a></li>
-      <li><a href="seat.html">Get a seat</a></li>
-      <li><a href="blog.html">Blog</a></li>
-      <li><a href="#updates">Get updates</a></li>
-      <li hidden><a href="fund.html">Fund the Research</a></li>
+      <li><a href="comedians.html">Comedians</a></li>
+      <li><a href="house.html">The House</a></li>
+      <li><a href="how-it-works.html">How it Works</a></li>
+      <li><a href="why.html">Why</a></li>
+      <li><a href="lines.html">Opening lines</a></li>
+      <li><a href="index.html#updates">Get updates</a></li>
     </ul></nav>
-    <div class="foot-house"><nav aria-label="The house"><h4>The house</h4><ul>
-      <li><a href="#house">Twin Pines photos</a></li>
+    <div class="foot-house"><nav aria-label="The House"><h4>The House</h4><ul>
+      <li><a href="house.html">Twin Pines photos</a></li>
       <li><a href="https://www.airbnb.com/rooms/805076411524991297" target="_blank" rel="noopener">Book on Airbnb ↗</a></li>
-      <li><a href="#experiment">The Experiment</a></li>
-      <li><a href="assets/the-wonderverse-one-pager.pdf" target="_blank" rel="noopener">One-pager (PDF)</a></li>
     </ul></nav>
     <nav aria-label="Other Labs" class="foot-other"><h4>Other Labs</h4><ul>
       <li><a href="https://fashionlabsedona.com" target="_blank" rel="noopener">Fashion Lab Sedona ↗</a></li>
       <li><a href="https://www.lightnet.org/labs/purpose" target="_blank" rel="noopener">Holomovement Purpose Lab ↗</a></li>
     </ul></nav></div>
     <nav aria-label="Partners"><h4>Partners</h4><ul>
+      <li><a href="partners.html">Partners &amp; sponsors →</a></li>
+      <li>Yoduh Capital</li>
       <li><a href="https://thedreammachine.org" target="_blank" rel="noopener">The Dream Machine ↗</a></li>
       <li><a href="https://www.sedonaaz.gov" target="_blank" rel="noopener">City of Sedona ↗</a></li>
       <li><a href="https://humankind.center" target="_blank" rel="noopener">Humankind ↗</a></li>
       <li><a href="https://sedonaqc.org/" target="_blank" rel="noopener">Sedona Quantum Consciousness ↗</a></li>
-      <li><a href="https://lightnet.org" target="_blank" rel="noopener">LightNet ↗</a></li>
     </ul></nav>
     <nav class="foot-contact" aria-label="Contact and follow"><h4>Contact</h4><ul>
-      <li><a href="mailto:lab@comedylabsedona.com">lab<wbr>@comedylabsedona.com</a></li>
-      <li hidden><a href="mailto:donations@comedylabsedona.com">donations<wbr>@comedylabsedona.com</a></li>
+      <li><a href="mailto:team@lightnet.org">team<wbr>@lightnet.org</a></li>
+      <li hidden><a href="mailto:team@lightnet.org">team<wbr>@lightnet.org</a></li>
       <li><a href="sms:+14242809561">Text 424-280-9561</a></li>
       <li><a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener">Instagram ↗</a></li>
       <li><a href="https://www.youtube.com/@comedylabsedona" target="_blank" rel="noopener">YouTube ↗</a></li>
@@ -804,5 +969,7 @@ a.btn.ghost{background:transparent;border:1.5px solid var(--rock);color:var(--ro
 <script src="assets/js/fun.js"></script>
 <script src="assets/js/lines-config.js"></script>
 <script src="assets/js/lines.js"></script>
+<script src="assets/js/wanted.js"></script>
+<!-- follower tracker hidden for now (Zenka, Dec 24): <script src="assets/js/ig-tracker.js" defer></script> -->
 </body>
 </html>

@@ -145,7 +145,7 @@
       msg.textContent = 'Posted. Thanks for the line!';
       sort = 'new';
       document.querySelectorAll('.tabs button').forEach(function (o) { o.setAttribute('aria-selected', String(o.dataset.sort === 'new')); });
-      return load();
+      return load().then(function () { if (!list.dataset.limit) list.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     }).catch(function () { msg.className = 'msg err'; msg.textContent = 'That did not post. Please try again.'; })
       .then(function () { btn.disabled = false; });
   });
