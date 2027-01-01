@@ -29,8 +29,8 @@
     '.sitenav__links a:hover,.sitenav__links a[aria-current]{color:#FFFFFF;background:rgba(255,255,255,.1)}' +
     '.sitenav__links a.cta,.sitenav__tix{background:#3FCF9E;color:#0B0B0B;font:700 .95rem/1 "Figtree",system-ui,sans-serif;padding:12px 18px;border-radius:999px;text-decoration:none;white-space:nowrap;box-shadow:0 0 0 1px rgba(63,207,158,.4),0 6px 18px rgba(63,207,158,.25)}' +
     '.sitenav__links a.cta:hover,.sitenav__tix:hover{background:#7FE0BF;color:#0B0B0B}' +
-    '.sitenav__links a.cta.seat{background:#7C3AED;color:#FFFFFF;box-shadow:0 0 0 1px rgba(124,58,237,.45),0 6px 18px rgba(124,58,237,.3)}' +
-    '.sitenav__links a.cta.seat:hover{background:#9B5DE5;color:#FFFFFF}' +
+    '.sitenav__links a.cta.seat{background:#B9A6E8;color:#0B0B0B;box-shadow:0 0 0 1px rgba(185,166,232,.35),0 6px 18px rgba(185,166,232,.15)}' +
+    '.sitenav__links a.cta.seat:hover{background:#CBBCF0;color:#0B0B0B}' +
     '.sitenav__links li.ctas{display:flex;gap:8px;margin-left:8px}' +
     '.sitenav__tix{display:none;padding:10px 14px;font-size:.9rem}' +
     '.sitenav__links a.ig{display:flex;align-items:center;gap:6px;color:#FFFFFF;background:linear-gradient(45deg,#F58529,#DD2A7B 50%,#8134AF);padding:9px 12px;margin-left:6px}' +
