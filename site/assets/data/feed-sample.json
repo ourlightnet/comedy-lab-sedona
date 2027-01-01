@@ -1,0 +1,156 @@
+{
+  "since": "2026-12-16",
+  "themes": [
+    "Afterlife",
+    "Extraterrestrials",
+    "AI and consciousness",
+    "Enlightenment",
+    "Everyday absurd"
+  ],
+  "layers": [
+    "Celebrations",
+    "Collaborations",
+    "Experiments in consciousness",
+    "Jedi economics"
+  ],
+  "accounts": [
+    {
+      "handle": "@comedylabsedona",
+      "name": "Comedy Lab Sedona",
+      "role": "The Lab",
+      "instagram": "https://instagram.com/comedylabsedona",
+      "youtube": "https://www.youtube.com/@comedylabsedona"
+    },
+    {
+      "handle": "@sample.comedian",
+      "name": "Sample Comedian",
+      "role": "Comedian",
+      "instagram": "https://instagram.com/"
+    },
+    {
+      "handle": "@sample.editor",
+      "name": "Sample Editor",
+      "role": "Editor",
+      "instagram": "https://instagram.com/"
+    },
+    {
+      "handle": "@sample.writer",
+      "name": "Sample Line Writer",
+      "role": "Line author"
+    }
+  ],
+  "posts": [
+    {
+      "date": "2026-12-18",
+      "platform": "instagram",
+      "url": "https://instagram.com/comedylabsedona",
+      "account": "@comedylabsedona",
+      "people": [
+        "@sample.comedian",
+        "@sample.editor"
+      ],
+      "line_id": 2,
+      "line": "What if an extraterrestrial needs a driver's license?",
+      "line_author": "@sample.writer",
+      "themes": [
+        "Extraterrestrials",
+        "Everyday absurd"
+      ],
+      "city": "Sedona, AZ",
+      "lat": 34.87,
+      "lng": -111.76,
+      "layers": [
+        "Celebrations",
+        "Collaborations"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/",
+      "account": "@sample.comedian",
+      "people": [
+        "@sample.comedian"
+      ],
+      "line_id": 1,
+      "line": "What if your dead grandmother has opinions about your dating life?",
+      "line_author": "@sample.writer",
+      "themes": [
+        "Afterlife"
+      ],
+      "city": "Austin, TX",
+      "lat": 30.27,
+      "lng": -97.74,
+      "layers": [
+        "Experiments in consciousness"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@comedylabsedona",
+      "account": "@comedylabsedona",
+      "people": [
+        "@sample.comedian"
+      ],
+      "line_id": 3,
+      "line": "What if enlightenment comes with customer service?",
+      "line_author": "@comedylabsedona",
+      "themes": [
+        "Enlightenment",
+        "Everyday absurd"
+      ],
+      "city": "Córdoba, Argentina",
+      "lat": -31.42,
+      "lng": -64.18,
+      "layers": [
+        "Jedi economics",
+        "Celebrations"
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "platform": "instagram",
+      "url": "https://instagram.com/",
+      "account": "@sample.editor",
+      "people": [
+        "@sample.editor",
+        "@sample.comedian"
+      ],
+      "line_id": 2,
+      "line": "What if an extraterrestrial needs a driver's license?",
+      "line_author": "@sample.writer",
+      "themes": [
+        "Extraterrestrials",
+        "AI and consciousness"
+      ],
+      "city": "London, UK",
+      "lat": 51.51,
+      "lng": -0.13,
+      "layers": [
+        "Collaborations",
+        "Experiments in consciousness"
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/",
+      "account": "@sample.comedian",
+      "people": [
+        "@sample.comedian"
+      ],
+      "line": "What if your phone became self-aware during a breakup?",
+      "line_author": "@sample.writer",
+      "themes": [
+        "AI and consciousness"
+      ],
+      "city": "Tokyo, Japan",
+      "lat": 35.68,
+      "lng": 139.69,
+      "layers": [
+        "Experiments in consciousness"
+      ]
+    }
+  ]
+}

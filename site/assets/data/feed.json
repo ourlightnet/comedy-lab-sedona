@@ -1,0 +1,28 @@
+{
+  "_how": "Every clip posted from December 16, 2026 on. Add one entry to posts per clip (newest anywhere, the page sorts). platform: instagram, tiktok or youtube. account: the handle that posted it. people: everyone in it (handles from accounts). line_id: the Opening Line's number on lines.html (leave out if none). themes: one or more meanings. lat/lng: where it was posted (search the city on latlong.net). layers: any of Celebrations, Collaborations, Experiments in consciousness, Jedi economics.",
+  "since": "2026-12-16",
+  "themes": [
+    "Afterlife",
+    "Extraterrestrials",
+    "AI and consciousness",
+    "Enlightenment",
+    "Everyday absurd"
+  ],
+  "layers": [
+    "Celebrations",
+    "Collaborations",
+    "Experiments in consciousness",
+    "Jedi economics"
+  ],
+  "accounts": [
+    {
+      "handle": "@comedylabsedona",
+      "name": "Comedy Lab Sedona",
+      "role": "The Lab",
+      "instagram": "https://instagram.com/comedylabsedona",
+      "tiktok": "https://www.tiktok.com/@comedylabsedona",
+      "youtube": "https://www.youtube.com/@comedylabsedona"
+    }
+  ],
+  "posts": []
+}
