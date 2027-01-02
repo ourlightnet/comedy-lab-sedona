@@ -59,20 +59,28 @@
       data._template = 'table';
       var btn = form.querySelector('button'); btn.disabled = true;
       done.hidden = true; err.hidden = true;
-      fetch('https://formsubmit.co/ajax/' + MAIL_TO, {
+      // Send two ways at once: a copy saved to the Supabase "submissions"
+      // table, and an email through FormSubmit. If either one works, the
+      // visitor sees "Got it", so one service being down can't lose it.
+      var SB = 'https://zagijqsxpwwyglvtukrf.supabase.co';
+      var SB_KEY = 'sb_publishable_R_ZZjlQvfUIeJ-Pu-HyezA_LiP4s81w';
+      var saved = fetch(SB + '/rest/v1/submissions', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY, Prefer: 'return=minimal' },
+        body: JSON.stringify({ form: String(data._subject || 'form').slice(0, 80), data: data })
+      }).then(function (r) { if (!r.ok) throw new Error('backup ' + r.status); });
+      var mailed = fetch('https://formsubmit.co/ajax/' + MAIL_TO, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(data)
       }).then(function (r) { return r.json(); }).then(function (r) {
         if (String(r.success) !== 'true') throw new Error(r.message || 'not sent');
-        form.reset(); done.hidden = false;
-      }).catch(function (x) {
-        // FormSubmit answers the very first submission with an activation
-        // notice; say so plainly instead of a generic failure.
-        var msg = String(x && x.message || '');
-        if (/activat/i.test(msg)) err.textContent = 'Almost there: this form is waiting to be activated by the Comedy Lab team. Please try again soon.';
-        if (window.console) console.warn('Form not sent:', msg);
-        err.hidden = false;
+      });
+      var ok = false, fails = [];
+      function pass() { if (!ok) { ok = true; form.reset(); done.hidden = false; } }
+      function fail(x) { fails.push(String(x && x.message || x)); if (window.console) console.warn('Form path failed:', x); }
+      Promise.all([saved.then(pass, fail), mailed.then(pass, fail)]).then(function () {
+        if (!ok) err.hidden = false;
       })
         .then(function () { btn.disabled = false; });
     });

@@ -143,26 +143,26 @@ main .wrap>*{min-width:0}
       <fieldset data-for="self">
         <legend>About you</legend>
         <div class="row2">
-          <label for="s-name">Full name<input id="s-name" name="Name" required maxlength="80" autocomplete="name"></label>
-          <label for="s-city">City<input id="s-city" name="City" required maxlength="80" autocomplete="address-level2"></label>
+          <label for="s-name">Full name<input id="s-name" name="Name" maxlength="80" autocomplete="name"></label>
+          <label for="s-city">City<input id="s-city" name="City" maxlength="80" autocomplete="address-level2"></label>
         </div>
         <div class="row2">
-          <label for="s-email">Email<input id="s-email" name="email" type="email" required maxlength="200" autocomplete="email"></label>
-          <label for="s-phone">Phone<input id="s-phone" name="Phone" type="tel" required maxlength="25" autocomplete="tel" placeholder="928 555 0123"></label>
+          <label for="s-email">Email<input id="s-email" name="email" type="email" maxlength="200" autocomplete="email"></label>
+          <label for="s-phone">Phone<input id="s-phone" name="Phone" type="tel" maxlength="25" autocomplete="tel" placeholder="928 555 0123"></label>
         </div>
         <div class="row2">
           <label for="s-role">I'm a<select id="s-role" name="Role"><option>Comedian</option><option>Editor</option></select></label>
-          <label for="s-ig">Your Instagram<input id="s-ig" name="Instagram" required maxlength="60" placeholder="@yourhandle" autocapitalize="off"></label>
+          <label for="s-ig">Your Instagram<input id="s-ig" name="Instagram" maxlength="60" placeholder="@yourhandle" autocapitalize="off"></label>
         </div>
         <div class="howto"><b>To apply, send us a clip by February 14.</b> Film a funny clip of 60 seconds or less and paste the link below (Instagram, TikTok, YouTube or Google Drive). If we love it, we'll invite you to post it as a Collab with <a href="https://instagram.com/comedylabsedona" target="_blank" rel="noopener">@comedylabsedona</a>.</div>
-        <label for="s-link">Link to your clip<input id="s-link" name="Clip link" data-url inputmode="url" required maxlength="300" placeholder="Instagram, TikTok, YouTube or Google Drive link"></label>
+        <label for="s-link">Link to your clip<input id="s-link" name="Clip link" data-url inputmode="url" maxlength="300" placeholder="Instagram, TikTok, YouTube or Google Drive link"></label>
         <label for="s-why">Why you? (optional)<textarea id="s-why" name="Why" maxlength="1000" placeholder="Your funniest credit, your weirdest skill, your favorite dead relative…"></textarea></label>
       </fieldset>
 
       <fieldset data-for="nominate" hidden>
         <legend>Who are you suggesting?</legend>
         <div class="row2">
-          <label for="n-name">Their name<input id="n-name" name="Nominee name" required maxlength="80"></label>
+          <label for="n-name">Their name<input id="n-name" name="Nominee name" maxlength="80"></label>
           <label for="n-city">Their city<input id="n-city" name="Nominee city" maxlength="80"></label>
         </div>
         <div class="row2">
@@ -179,17 +179,17 @@ main .wrap>*{min-width:0}
       <fieldset data-for="nominate" hidden>
         <legend>About you</legend>
         <div class="row2">
-          <label for="y-name">Your name<input id="y-name" name="Name" required maxlength="80" autocomplete="name"></label>
-          <label for="y-email">Your email<input id="y-email" name="email" type="email" required maxlength="200" autocomplete="email"></label>
+          <label for="y-name">Your name<input id="y-name" name="Name" maxlength="80" autocomplete="name"></label>
+          <label for="y-email">Your email<input id="y-email" name="email" type="email" maxlength="200" autocomplete="email"></label>
         </div>
-        <label for="y-phone">Your phone<input id="y-phone" name="Phone" type="tel" required maxlength="25" autocomplete="tel"></label>
+        <label for="y-phone">Your phone<input id="y-phone" name="Phone" type="tel" maxlength="25" autocomplete="tel"></label>
       </fieldset>
 
       <input class="signup__trap" type="text" name="_honey" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <p class="small">We only use your details to contact you about the Comedy Lab.</p>
+      <p class="small">We only use your details to contact you about the Comedy Lab. Questions? Email <a href="mailto:team@lightnet.org">team@lightnet.org</a>.</p>
       <button class="btn" type="submit">Send it</button>
       <p class="signup__done" role="status" hidden>Got it! The team reads every one and will be in touch.</p>
-      <p class="signup__err" role="status" hidden>That didn't send. Please try again, or DM us on Instagram @comedylabsedona.</p>
+      <p class="signup__err" role="status" hidden>That didn't send. Please try again, or email us at <a href="mailto:team@lightnet.org">team@lightnet.org</a>.</p>
     </form>
   </div>
 </div></main>
