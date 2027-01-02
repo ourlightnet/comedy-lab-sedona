@@ -5,6 +5,7 @@
      things we most want people to do, as full buttons. Opening Lines and Why stay
      in the footer and on the How it Works page. */
   var LINKS = [
+    ['Clips', 'clips.html'],
     ['Comedians', 'comedians.html'],
     ['The House', 'house.html'],
     ['How it Works', 'how-it-works.html']
